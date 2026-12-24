@@ -1,0 +1,174 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6553 >>
+stream
+q 0.145 0.388 0.922 rg 0.0 748.0 595.0 94.0 re f Q
+q 0.860 0.920 1.000 rg BT /F2 10 Tf 42.0 804.0 Td (SMART LEARNING SMK  |  RINGKASAN MATERI LURING) Tj ET Q
+q 1.000 1.000 1.000 rg BT /F2 18 Tf 42.0 778.0 Td (Dasar-Dasar Jaringan Komputer \(Kelas X SMK\)) Tj ET Q
+q 0.900 0.950 1.000 rg BT /F1 10.5 Tf 42.0 760.0 Td (Studi Kasus: Topologi LAN ke WAN, Pengalamatan IPv4, dan Media Transmisi) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 716.0 Td (1. Urutan Emas Arsitektur Jaringan \(LAN ke WAN\)) Tj ET Q
+q 0.145 0.388 0.922 RG 1.20 w 42.0 710.0 m 553.0 710.0 l S Q
+q 0.970 0.980 0.990 rg 0.800 0.840 0.880 RG 0.80 w 42.0 624.0 511.0 74.0 re B Q
+q 1.000 1.000 1.000 rg 0.145 0.388 0.922 RG 1.20 w 56.0 642.0 76.0 38.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 66.0 663.0 Td (PC Client) Tj ET Q
+q 0.280 0.330 0.410 rg BT /F1 7.8 Tf 66.0 650.0 Td (End Device) Tj ET Q
+q 0.145 0.388 0.922 RG 1.50 w 132.0 661.0 m 158.0 661.0 l S Q
+q 1.000 1.000 1.000 rg 0.145 0.388 0.922 RG 1.20 w 158.0 642.0 76.0 38.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 168.0 663.0 Td (Kabel UTP) Tj ET Q
+q 0.280 0.330 0.410 rg BT /F1 7.8 Tf 168.0 650.0 Td (Cat6 / RJ-45) Tj ET Q
+q 0.145 0.388 0.922 RG 1.50 w 234.0 661.0 m 260.0 661.0 l S Q
+q 1.000 1.000 1.000 rg 0.145 0.388 0.922 RG 1.20 w 260.0 642.0 76.0 38.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 270.0 663.0 Td (Switch) Tj ET Q
+q 0.280 0.330 0.410 rg BT /F1 7.8 Tf 270.0 650.0 Td (LAN \(Layer 2\)) Tj ET Q
+q 0.145 0.388 0.922 RG 1.50 w 336.0 661.0 m 362.0 661.0 l S Q
+q 0.940 0.990 0.980 rg 0.050 0.580 0.530 RG 1.20 w 362.0 642.0 76.0 38.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 372.0 663.0 Td (Router) Tj ET Q
+q 0.280 0.330 0.410 rg BT /F1 7.8 Tf 372.0 650.0 Td (Gateway \(L3\)) Tj ET Q
+q 0.050 0.580 0.530 RG 1.50 w 438.0 661.0 m 464.0 661.0 l S Q
+q 1.000 1.000 1.000 rg 0.050 0.580 0.530 RG 1.20 w 464.0 642.0 76.0 38.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 474.0 663.0 Td (Internet) Tj ET Q
+q 0.280 0.330 0.410 rg BT /F1 7.8 Tf 474.0 650.0 Td (WAN / ISP) Tj ET Q
+q 0.110 0.310 0.850 rg BT /F2 10 Tf 48.0 598.0 Td (- PC Client:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 10 Tf 150.0 598.0 Td (Perangkat pengguna \(laptop/desktop\) dengan NIC dan IP lokal, mis. 192.168.10.12.) Tj ET Q
+q 0.110 0.310 0.850 rg BT /F2 10 Tf 48.0 580.0 Td (- Kabel UTP:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 10 Tf 150.0 580.0 Td (Unshielded Twisted Pair \(Cat5e/Cat6\) berkonektor RJ-45, jarak ideal <= 100 m.) Tj ET Q
+q 0.110 0.310 0.850 rg BT /F2 10 Tf 48.0 562.0 Td (- Switch \(LAN\):) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 10 Tf 150.0 562.0 Td (Menghubungkan banyak PC di satu ruangan memakai alamat MAC \(Layer 2\).) Tj ET Q
+q 0.110 0.310 0.850 rg BT /F2 10 Tf 48.0 544.0 Td (- Router \(Gateway\):) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 10 Tf 150.0 544.0 Td (Menghubungkan LAN ke WAN/Internet dengan IP Default Gateway \(mis. .10.1\).) Tj ET Q
+q 0.110 0.310 0.850 rg BT /F2 10 Tf 48.0 526.0 Td (- Internet \(WAN\):) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 10 Tf 150.0 526.0 Td (Jaringan global lintas kota/negara melalui penyedia layanan Internet \(ISP\).) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 492.0 Td (2. Ringkasan Peran Perangkat Utama) Tj ET Q
+q 0.145 0.388 0.922 RG 1.20 w 42.0 486.0 m 553.0 486.0 l S Q
+q 0.120 0.160 0.230 rg 42.0 458.0 511.0 22.0 re f Q
+q 1.000 1.000 1.000 rg BT /F2 9.5 Tf 50.0 465.0 Td (Perangkat) Tj ET Q
+q 1.000 1.000 1.000 rg BT /F2 9.5 Tf 155.0 465.0 Td (Lapisan / Alamat) Tj ET Q
+q 1.000 1.000 1.000 rg BT /F2 9.5 Tf 295.0 465.0 Td (Fungsi Utama) Tj ET Q
+q 0.970 0.980 0.990 rg 0.880 0.910 0.940 RG 0.50 w 42.0 436.0 511.0 22.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 50.0 443.0 Td (PC Client) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F3 9 Tf 155.0 443.0 Td (NIC / IPv4 Privat) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.5 Tf 295.0 443.0 Td (Mengirim & menerima permintaan data pengguna.) Tj ET Q
+q 1.000 1.000 1.000 rg 0.880 0.910 0.940 RG 0.50 w 42.0 414.0 511.0 22.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 50.0 421.0 Td (Switch) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F3 9 Tf 155.0 421.0 Td (Layer 2 / Alamat MAC) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.5 Tf 295.0 421.0 Td (Pusat koneksi topologi Star di dalam satu LAN.) Tj ET Q
+q 0.970 0.980 0.990 rg 0.880 0.910 0.940 RG 0.50 w 42.0 392.0 511.0 22.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 50.0 399.0 Td (Router) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F3 9 Tf 155.0 399.0 Td (Layer 3 / Alamat IP) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.5 Tf 295.0 399.0 Td (Merutekan paket antarjaringan & menjalankan NAT.) Tj ET Q
+q 1.000 1.000 1.000 rg 0.880 0.910 0.940 RG 0.50 w 42.0 370.0 511.0 22.0 re B Q
+q 0.060 0.090 0.160 rg BT /F2 9.5 Tf 50.0 377.0 Td (Access Point) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F3 9 Tf 155.0 377.0 Td (Layer 2 / Wi-Fi) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.5 Tf 295.0 377.0 Td (Menghubungkan perangkat nirkabel ke LAN kabel.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 336.0 Td (3. Pengalamatan IPv4 & Subnet Mask /24) Tj ET Q
+q 0.145 0.388 0.922 RG 1.20 w 42.0 330.0 m 553.0 330.0 l S Q
+q 0.060 0.090 0.160 rg BT /F1 10 Tf 48.0 308.0 Td (Rentang IP Privat \(RFC 1918\) untuk jaringan lokal sekolah / laboratorium:) Tj ET Q
+q 0.050 0.460 0.430 rg BT /F3 10 Tf 56.0 290.0 Td (10.0.0.0/8   |   172.16.0.0/12   |   192.168.0.0/16) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 10 Tf 48.0 268.0 Td (Contoh jaringan lab: 192.168.10.0/24  \(Subnet Mask: 255.255.255.0\)) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 56.0 250.0 Td (- Alamat Network   : 192.168.10.0     \(identitas jaringan, tidak dipasang ke PC\)) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 56.0 234.0 Td (- Host Aktif \(254\) : 192.168.10.1 - 192.168.10.254  \(.1 umumnya Router Gateway\)) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 56.0 218.0 Td (- Alamat Broadcast : 192.168.10.255   \(siaran ke seluruh perangkat dalam LAN\)) Tj ET Q
+q 0.940 0.990 0.980 rg 0.050 0.580 0.530 RG 1.00 w 42.0 74.0 511.0 56.0 re B Q
+q 0.050 0.460 0.430 rg BT /F2 9.5 Tf 56.0 110.0 Td (TIPS BELAJAR MANDIRI & KESEHATAN MATA \(ATURAN 20-20-20\)) Tj ET Q
+q 0.070 0.370 0.350 rg BT /F1 9.5 Tf 56.0 94.0 Td (Setiap 20-30 menit menatap layar, istirahatkan mata selama minimal 20 detik - 2 menit) Tj ET Q
+q 0.070 0.370 0.350 rg BT /F1 9.5 Tf 56.0 81.0 Td (dengan memandang objek berjarak +/- 6 meter. Belajar bertahap jauh lebih efektif!) Tj ET Q
+q 0.390 0.450 0.550 rg BT /F1 8.5 Tf 42.0 34.0 Td (Smart Learning SMK - Ringkasan Luring \(Halaman 1 dari 2\)) Tj ET Q
+q 0.390 0.450 0.550 rg BT /F1 8.5 Tf 380.0 34.0 Td (Dikurasi: Guru TJKT Kelas X SMK) Tj ET Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 5294 >>
+stream
+q 0.050 0.580 0.530 rg 0.0 796.0 595.0 46.0 re f Q
+q 1.000 1.000 1.000 rg BT /F2 12 Tf 42.0 814.0 Td (LANJUTAN: MEDIA TRANSMISI, T568B, & PANDUAN EVALUASI) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 762.0 Td (4. Perbandingan Media Transmisi & Standar T568B) Tj ET Q
+q 0.050 0.580 0.530 RG 1.20 w 42.0 756.0 m 553.0 756.0 l S Q
+q 0.050 0.460 0.430 rg BT /F2 10 Tf 48.0 732.0 Td (- Kabel UTP \(Cat5e/Cat6\):) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 10 Tf 178.0 732.0 Td (Sinyal listrik tembaga, jarak <= 100 m, ekonomis untuk lab komputer.) Tj ET Q
+q 0.050 0.460 0.430 rg BT /F2 10 Tf 48.0 714.0 Td (- Fiber Optik:) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 10 Tf 178.0 714.0 Td (Pulsa cahaya serat kaca, jarak jauh, kebal interferensi petir/listrik.) Tj ET Q
+q 0.050 0.460 0.430 rg BT /F2 10 Tf 48.0 696.0 Td (- Wi-Fi \(IEEE 802.11\):) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 10 Tf 178.0 696.0 Td (Gelombang radio 2,4/5 GHz, praktis untuk ponsel/laptop dalam ruangan.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 10.5 Tf 48.0 666.0 Td (Urutan Warna Straight-Through Standar T568B \(Pin 1 -> Pin 8\):) Tj ET Q
+q 0.990 0.840 0.670 rg 0.600 0.650 0.720 RG 0.60 w 42.0 636.0 60.0 22.0 re B Q
+q 0.490 0.180 0.070 rg BT /F2 8 Tf 47.0 643.0 Td (1.P-Oranye) Tj ET Q
+q 0.980 0.450 0.090 rg 0.600 0.650 0.720 RG 0.60 w 106.0 636.0 60.0 22.0 re B Q
+q 1.000 1.000 1.000 rg BT /F2 8 Tf 111.0 643.0 Td (2.Oranye) Tj ET Q
+q 0.730 0.970 0.820 rg 0.600 0.650 0.720 RG 0.60 w 170.0 636.0 60.0 22.0 re B Q
+q 0.080 0.330 0.180 rg BT /F2 8 Tf 175.0 643.0 Td (3.P-Hijau) Tj ET Q
+q 0.150 0.390 0.920 rg 0.600 0.650 0.720 RG 0.60 w 234.0 636.0 60.0 22.0 re B Q
+q 1.000 1.000 1.000 rg BT /F2 8 Tf 239.0 643.0 Td (4.Biru) Tj ET Q
+q 0.750 0.860 0.990 rg 0.600 0.650 0.720 RG 0.60 w 298.0 636.0 60.0 22.0 re B Q
+q 0.120 0.230 0.540 rg BT /F2 8 Tf 303.0 643.0 Td (5.P-Biru) Tj ET Q
+q 0.090 0.640 0.290 rg 0.600 0.650 0.720 RG 0.60 w 362.0 636.0 60.0 22.0 re B Q
+q 1.000 1.000 1.000 rg BT /F2 8 Tf 367.0 643.0 Td (6.Hijau) Tj ET Q
+q 0.910 0.830 0.760 rg 0.600 0.650 0.720 RG 0.60 w 426.0 636.0 60.0 22.0 re B Q
+q 0.270 0.100 0.010 rg BT /F2 8 Tf 431.0 643.0 Td (7.P-Cokelat) Tj ET Q
+q 0.470 0.210 0.060 rg 0.600 0.650 0.720 RG 0.60 w 490.0 636.0 60.0 22.0 re B Q
+q 1.000 1.000 1.000 rg BT /F2 8 Tf 495.0 643.0 Td (8.Cokelat) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 592.0 Td (5. Transparansi Penilaian Adaptif \(Smart Learning SMK\)) Tj ET Q
+q 0.050 0.580 0.530 RG 1.20 w 42.0 586.0 m 553.0 586.0 l S Q
+q 0.940 0.960 1.000 rg 0.580 0.770 0.990 RG 0.80 w 42.0 554.0 511.0 28.0 re B Q
+q 0.110 0.310 0.850 rg BT /F3 11 Tf 108.0 564.0 Td (Skor Komposit  =  \(0,60 x L\)  +  \(0,25 x H\)  +  \(0,15 x M\)) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 532.0 Td (- L \(60%\) : Rata-rata nilai latihan terakhir pada topik tersebut \(skala 0-100\).) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 515.0 Td (- H \(25%\) : Kemandirian tanpa Hint \(0 hint = 100 | 1 hint = 70 | 2 hint = 35 | >=3 hint = 0\).) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 498.0 Td (- M \(15%\) : Persentase materi wajib yang sudah kamu selesaikan pada topik tersebut.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 481.0 Td (- Jalur Dasar     : Jika L < 60 ATAU Skor Komposit < 60.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 464.0 Td (- Jalur Lanjutan  : Jika Komposit >= 80 DAN L >= 80 DAN jumlah Hint <= 1.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 447.0 Td (- Jalur Menengah  : Kondisi selain kedua kriteria di atas.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 410.0 Td (6. Checklist Cepat Troubleshooting Lab Jaringan) Tj ET Q
+q 0.050 0.580 0.530 RG 1.20 w 42.0 404.0 m 553.0 404.0 l S Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 382.0 Td ([ ] Pastikan lampu indikator port pada NIC PC dan Switch menyala.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 364.0 Td ([ ] Cek kabel UTP dengan LAN Tester bila koneksi sering putus.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 346.0 Td ([ ] Pastikan IP satu ruangan berada di network yang sama dan tidak duplikat.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 328.0 Td ([ ] Jika ping lokal berhasil tapi Internet gagal: periksa Default Gateway & Router.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 9.8 Tf 50.0 310.0 Td ([ ] Selalu cantumkan sumber rujukan asli saat menjawab soal uraian evaluasi!) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 13 Tf 42.0 270.0 Td (7. Daftar Rujukan Terkurasi) Tj ET Q
+q 0.050 0.580 0.530 RG 1.20 w 42.0 264.0 m 553.0 264.0 l S Q
+q 0.200 0.250 0.330 rg BT /F1 9.3 Tf 50.0 242.0 Td (1. Kemendikbudristek \(2022\). Dasar-Dasar Teknik Jaringan Komputer dan Telekomunikasi Kelas X SMK.) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F1 9.3 Tf 50.0 226.0 Td (2. Kurose, J. F., & Ross, K. W. \(2021\). Computer Networking: A Top-Down Approach \(8th ed.\). Pearson.) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F1 9.3 Tf 50.0 210.0 Td (3. IETF RFC 1918: Address Allocation for Private Internets.) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F1 9.3 Tf 50.0 194.0 Td (4. ANSI/TIA-568 Commercial Building Telecommunications Cabling Standard.) Tj ET Q
+q 0.390 0.450 0.550 rg BT /F1 8.5 Tf 42.0 34.0 Td (Smart Learning SMK - Ringkasan Luring \(Halaman 2 dari 2\)) Tj ET Q
+q 0.390 0.450 0.550 rg BT /F1 8.5 Tf 360.0 34.0 Td (Dapat dibaca luring tanpa kuota Internet) Tj ET Q
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000421 00000 n 
+0000007026 00000 n 
+0000007172 00000 n 
+0000012518 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+12664
+%%EOF

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Topologi &amp; Latihan — Smart Learning SMK</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/icon-192.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main id="main-content" class="page-main">
+    <div class="container stack">
+      <div class="page-header">
+        <div>
+          <span class="badge badge-primary">Latihan Adaptif &amp; Progressive Hint</span>
+          <h1 class="page-title mt-1">Simulasi Topologi &amp; Latihan Soal</h1>
+          <p class="page-subtitle">Gunakan Drag-and-Drop di desktop, Tap-to-Connect di ponsel, atau menu dropdown aksesibilitas.</p>
+        </div>
+        <div class="row">
+          <label for="sim-topic-select" class="sr-only">Pilih topik latihan</label>
+          <select id="sim-topic-select" class="select" style="width:auto;min-width:210px;"></select>
+          <button type="button" id="sim-help-btn" class="btn btn-calm">Butuh Bantuan</button>
+        </div>
+      </div>
+
+      <div class="card card-compact row-between" id="adaptive-mode-bar">
+        <div class="text-sm">
+          <strong>Mode Paket Soal:</strong>
+          <span id="adaptive-mode-desc" class="text-muted">Menyesuaikan otomatis dengan jalur adaptifmu saat ini.</span>
+        </div>
+        <div class="row" role="group" aria-label="Pilih mode paket soal">
+          <button type="button" class="btn btn-sm btn-primary" id="btn-mode-adaptive">Sesuai Jalur</button>
+          <button type="button" class="btn btn-sm btn-secondary" id="btn-mode-all">Semua Soal Topik</button>
+        </div>
+      </div>
+
+      <div class="grid grid-sidebar">
+        <section id="sim-stage" class="card stack" aria-label="Area latihan dan simulasi">
+          <p class="text-muted">Memuat soal latihan…</p>
+        </section>
+
+        <aside class="stack" aria-label="Panel progres mandiri">
+          <div class="card card-compact stack" style="gap:10px;">
+            <h2 class="card-title" style="margin:0;">Status Mandiri Topik</h2>
+            <div class="row-between">
+              <span class="text-sm text-muted">Jalur Saat Ini</span>
+              <span id="side-pathway-badge" class="badge badge-calm">Dasar</span>
+            </div>
+            <div class="row-between text-sm">
+              <span class="text-muted">Skor Komposit</span>
+              <strong id="side-composite">0 / 100</strong>
+            </div>
+            <div class="row-between text-sm">
+              <span class="text-muted">Hint Unik Sesi Ini</span>
+              <strong id="side-hints-used">0 hint (H = 100)</strong>
+            </div>
+            <div class="row-between text-sm">
+              <span class="text-muted">Materi Selesai (M)</span>
+              <strong id="side-mat-pct">0%</strong>
+            </div>
+            <div class="row-between text-sm">
+              <span class="text-muted">Siklus Ulang</span>
+              <strong id="side-retry-count">0 / 2</strong>
+            </div>
+            <hr class="divider" style="margin:4px 0;">
+            <p class="text-xs text-muted" style="margin:0;" id="side-auto-hint-rule">
+              Aturan <em>H</em>: akumulasi hint unik pada satu sesi percobaan (0=100, 1=70, 2=35, ≥3=0).
+            </p>
+          </div>
+
+          <div class="card card-compact">
+            <h2 class="card-title">Navigasi Cepat</h2>
+            <div class="stack" style="gap:8px;">
+              <a id="side-materi-link" href="./materi.html" class="btn btn-secondary btn-sm w-full">Tinjau Ulang Materi</a>
+              <a href="./evaluasi.html" class="btn btn-secondary btn-sm w-full">Evaluasi Hibrida (Uraian)</a>
+              <a href="./progres.html" class="btn btn-secondary btn-sm w-full">Rincian Progres Privat</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="./js/pages/simulasi-page.js"></script>
+</body>
+</html>

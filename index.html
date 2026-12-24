@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Smart Learning SMK</title>
+  <meta name="description" content="Platform pembelajaran adaptif Dasar-Dasar Jaringan Komputer untuk peserta didik kelas X SMK.">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/icon-192.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main id="main-content" class="page-main">
+    <div class="container stack" style="gap:24px;">
+      <section class="hero" aria-label="Pengantar Smart Learning SMK">
+        <div>
+          <span class="badge badge-primary">Kelas X SMK · Dasar-Dasar Jaringan Komputer</span>
+          <h1>Belajar Jaringan Secara Adaptif, Tenang, dan Sesuai Ritmemu</h1>
+          <p>Pilih format belajar favoritmu (teks, ilustrasi, atau video bertranskrip), praktikkan simulasi topologi langsung di browser, dan dapatkan petunjuk bertahap tanpa tekanan papan peringkat publik.</p>
+          <div class="row" id="hero-actions">
+            <button type="button" id="btn-start-diagnostic" class="btn btn-primary">Mulai Kuis Diagnostik Awal</button>
+            <a href="./materi.html" class="btn btn-secondary">Lihat Materi</a>
+          </div>
+          <div id="hero-status-note" class="text-sm text-muted mt-2"></div>
+        </div>
+        <div class="card card-compact" id="hero-status-card" style="background:var(--bg-subtle);">
+          <img src="./assets/img/topology-overview.svg" alt="Ilustrasi alur jaringan dari PC Client ke Switch, Router, dan Internet" width="920" height="340" style="border-radius:10px;border:1px solid var(--border-soft);">
+          <div class="row-between mt-2">
+            <span class="text-xs font-bold text-muted">Ringkasan Luring Siap Unduh</span>
+            <a href="./assets/pdf/ringkasan-jaringan.pdf" download class="text-xs font-bold">Unduh PDF (~13 KB)</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="topics-heading">
+        <div class="row-between mb-2">
+          <div>
+            <h2 id="topics-heading" style="margin:0;font-size:1.3rem;">Topik Pembelajaran</h2>
+            <p class="text-sm text-muted" style="margin:2px 0 0;">Progres dan jalur adaptif dihitung privat untuk masing-masing topik.</p>
+          </div>
+          <a href="./progres.html" class="btn btn-secondary btn-sm">Progres Saya</a>
+        </div>
+        <div class="grid grid-3" id="topics-grid"></div>
+      </section>
+
+      <section class="grid grid-2" aria-label="Fitur pendukung pembelajaran">
+        <article class="card">
+          <span class="badge badge-calm">Ramah Siswa &amp; Aksesibel</span>
+          <h2 class="card-title mt-1">Umpan Balik Empatik &amp; Pengingat Jeda</h2>
+          <p class="text-sm text-muted">Saat mengalami 2 kali salah berturut-turut, sistem tidak menghukum dengan warna merah keras—melainkan menampilkan dukungan hangat, petunjuk otomatis (Hint 1), dan opsi jeda 2 menit. Pengatur waktu aktif juga mengingatkan istirahat mata tiap 20–30 menit.</p>
+          <a href="./simulasi.html" class="btn btn-calm btn-sm mt-1">Coba Simulasi Topologi</a>
+        </article>
+        <article class="card">
+          <span class="badge badge-warn">Aman &amp; Berintegritas</span>
+          <h2 class="card-title mt-1">Evaluasi Hibrida &amp; Forum Anonim Terlindungi</h2>
+          <p class="text-sm text-muted">Bertanya di forum bisa dilakukan secara anonim di hadapan sesama siswa, sementara setiap evaluasi uraian dilengkapi kotak sumber rujukan dan diverifikasi langsung oleh guru melalui Dasbor Guru.</p>
+          <div class="row mt-1">
+            <a href="./evaluasi.html" class="btn btn-secondary btn-sm">Evaluasi Hibrida</a>
+            <a href="./diskusi.html" class="btn btn-secondary btn-sm">Forum Aman</a>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <!-- Modal Kuis Diagnostik Awal -->
+  <div id="diagnostic-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="diag-title">
+    <div class="modal-panel">
+      <div class="row-between">
+        <span class="badge badge-primary">Kuis Diagnostik Awal</span>
+        <span id="diag-step-label" class="text-xs font-bold text-muted">1 / 3</span>
+      </div>
+      <h2 id="diag-title" class="card-title mt-1">Kenali Titik Awal &amp; Format Belajar Favoritmu</h2>
+      <div class="progress-track mt-1 mb-2"><div id="diag-progress-bar" class="progress-fill" style="width:33%;"></div></div>
+      <div id="diag-body"></div>
+      <div class="row-between mt-3">
+        <button type="button" class="btn btn-secondary btn-sm" id="diag-close-btn">Tutup</button>
+        <div class="row">
+          <button type="button" class="btn btn-secondary btn-sm hidden" id="diag-prev-btn">Sebelumnya</button>
+          <button type="button" class="btn btn-primary btn-sm" id="diag-next-btn">Lanjut</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/pages/index-page.js"></script>
+</body>
+</html>

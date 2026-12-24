@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progres Belajar Privat — Smart Learning SMK</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/icon-192.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main id="main-content" class="page-main">
+    <div class="container stack">
+      <div class="page-header">
+        <div>
+          <span class="badge badge-success">Privat · Tanpa Papan Peringkat Publik</span>
+          <h1 class="page-title mt-1">Progres Belajar Pribadi</h1>
+          <p class="page-subtitle">Hanya kamu dan guru kelasmu yang dapat melihat perkembangan ini. Bandingkan kemajuan dengan dirimu kemarin.</p>
+        </div>
+        <button type="button" id="btn-reset-demo" class="btn btn-danger-outline btn-sm">Reset Data Demo Lokal</button>
+      </div>
+
+      <section class="grid grid-3" id="progres-topics-cards"></section>
+
+      <section class="grid grid-sidebar">
+        <div class="stack">
+          <div class="card">
+            <h2 class="card-title">Rincian Bobot Adaptif (Topik Utama)</h2>
+            <p class="text-xs text-muted" style="margin-top:0;">Rumus transparan: <code>Skor Komposit = (0,60 × L) + (0,25 × H) + (0,15 × M)</code></p>
+            <div id="weight-breakdown" class="stack mt-2"></div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Grafik Perkembangan Nilai Pribadi</h2>
+            <div id="score-chart-host"></div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Riwayat Latihan &amp; Evaluasi Hibrida</h2>
+            <div class="table-wrap" id="attempts-table-host"></div>
+          </div>
+        </div>
+
+        <aside class="stack">
+          <div class="card card-compact stack" style="gap:10px;">
+            <h2 class="card-title" style="margin:0;">Peran Mitra Diskusi Sebaya</h2>
+            <p class="text-sm text-muted" style="margin:0;">Terbuka secara sukarela (opt-in) bagi siswa yang mencapai <strong>Jalur Lanjutan</strong> pada minimal satu topik.</p>
+            <label class="checkbox-row">
+              <input type="checkbox" id="peer-optin-toggle">
+              <span id="peer-optin-label">Aktifkan kesediaan membantu teman sekelas</span>
+            </label>
+            <span id="peer-optin-note" class="text-xs text-muted"></span>
+          </div>
+
+          <div class="card card-compact">
+            <h2 class="card-title">Status Pendampingan Guru</h2>
+            <div id="my-escalations-host" class="text-sm text-muted">Belum ada tiket eskalasi.</div>
+          </div>
+
+          <div class="card card-compact">
+            <h2 class="card-title">Catatan Pengingat Jeda Layar</h2>
+            <div id="break-logs-host" class="text-sm text-muted">Belum ada interaksi pengingat jeda tercatat.</div>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="./js/pages/progres-page.js"></script>
+</body>
+</html>
