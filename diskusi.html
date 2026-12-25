@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forum Diskusi Aman — Smart Learning SMK</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/icon-192.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main id="main-content" class="page-main">
+    <div class="container stack">
+      <div class="page-header">
+        <div>
+          <span class="badge badge-calm">Forum Diskusi Aman &amp; Peer Scaffolding</span>
+          <h1 class="page-title mt-1">Tanya Bebas Rasa Malu, Saling Membantu</h1>
+          <p class="page-subtitle">Identitas pengirim anonim disembunyikan dari sesama siswa; guru tetap menjaga keamanan melalui audit log.</p>
+        </div>
+        <button type="button" id="btn-toggle-new-thread" class="btn btn-primary">+ Buat Pertanyaan Baru</button>
+      </div>
+
+      <!-- Banner Panduan Etika Diskusi (wajib centang sebelum kirim pertama) -->
+      <section class="callout callout-calm" aria-label="Panduan Etika Diskusi">
+        <div class="row-between">
+          <strong>Panduan Etika Diskusi Aman</strong>
+          <span id="ethics-status-badge" class="badge badge-neutral">Belum Dikonfirmasi</span>
+        </div>
+        <ul class="text-sm mt-1" style="margin-bottom:8px;padding-left:20px;">
+          <li>Gunakan bahasa yang sopan, saling menghargai, dan tidak mengejek pertanyaan teman.</li>
+          <li>Fitur <strong>Tanya Anonim</strong> menyamarkan namamu dari sesama siswa (identitas asli hanya tercatat untuk keperluan moderasi guru).</li>
+          <li>Gunakan tombol <strong>Lapor Pesan</strong> apabila menemukan konten yang kurang pantas.</li>
+        </ul>
+        <label class="checkbox-row" style="min-height:36px;">
+          <input type="checkbox" id="ethics-checkbox">
+          <span>Saya memahami dan setuju untuk menjaga etika diskusi yang aman dan saling menghargai.</span>
+        </label>
+      </section>
+
+      <!-- Form Buat Pertanyaan -->
+      <form id="new-thread-form" class="card stack hidden">
+        <h2 class="card-title" style="margin:0;">Buat Topik Diskusi Baru</h2>
+        <div class="grid grid-2">
+          <div class="field">
+            <label for="thread-topic">Topik</label>
+            <select id="thread-topic" class="select"></select>
+          </div>
+          <div class="field" style="justify-content:center;">
+            <label class="checkbox-row" style="padding-top:18px;">
+              <input type="checkbox" id="thread-anon">
+              <span><strong>Kirim sebagai Anonim</strong> (khusus sesama siswa)</span>
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="thread-title">Judul Pertanyaan</label>
+          <input type="text" id="thread-title" class="input" placeholder="Contoh: Bedanya kabel Straight-Through dan Cross-Over apa ya?" required maxlength="160">
+        </div>
+        <div class="field">
+          <label for="thread-body">Isi Pertanyaan / Ceritakan bagian yang membingungkan</label>
+          <textarea id="thread-body" class="textarea" rows="3" placeholder="Jelaskan singkat apa yang sudah kamu coba agar teman atau guru lebih mudah membantu..." required></textarea>
+        </div>
+        <div class="row">
+          <button type="submit" class="btn btn-primary">Kirim ke Forum</button>
+          <button type="button" id="btn-cancel-thread" class="btn btn-secondary btn-sm">Batal</button>
+        </div>
+      </form>
+
+      <div class="grid grid-sidebar">
+        <section class="stack" aria-label="Daftar diskusi forum">
+          <div class="card card-compact row">
+            <label for="filter-topic" class="sr-only">Filter topik</label>
+            <select id="filter-topic" class="select" style="width:auto;min-width:190px;">
+              <option value="all">Semua Topik</option>
+            </select>
+            <label for="search-forum" class="sr-only">Cari diskusi</label>
+            <input type="search" id="search-forum" class="input" placeholder="Cari pertanyaan..." style="flex:1;min-width:180px;">
+          </div>
+
+          <div id="threads-list" class="stack"></div>
+        </section>
+
+        <aside class="stack" aria-label="Mitra Diskusi Sebaya">
+          <div class="card card-compact stack" style="gap:10px;">
+            <h2 class="card-title" style="margin:0;">Mitra Diskusi Sebaya</h2>
+            <p class="text-xs text-muted" style="margin:0;">Maksimal 3 siswa Jalur Lanjutan yang secara sukarela (opt-in) siap membantu teman sekelas.</p>
+            <div id="peer-mentors-list" class="stack" style="gap:8px;"></div>
+          </div>
+
+          <div class="card card-compact">
+            <h2 class="card-title">Catatan Privasi Anonim</h2>
+            <p class="text-xs text-muted" style="margin:0;">
+              Pada Mode Siswa, data <code>author_id</code> dan nama asli pengirim pesan anonim <strong>dihapus dari respons data</strong> yang diterima UI sebelum ditampilkan. Coba beralih ke <em>Mode Guru</em> di pojok atas untuk melihat alur moderasi ber-audit log di <a href="./guru.html">Dasbor Guru</a>.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <!-- Modal Lapor Pesan -->
+  <div id="report-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="modal-panel">
+      <span class="badge badge-warn">Moderasi Keamanan Forum</span>
+      <h2 id="report-modal-title" class="card-title mt-1">Lapor Pesan kepada Guru</h2>
+      <form id="report-form" class="stack mt-2">
+        <div class="field">
+          <label for="report-reason">Alasan Laporan</label>
+          <select id="report-reason" class="select">
+            <option value="Bahasa kurang sopan / merendahkan teman">Bahasa kurang sopan / merendahkan teman</option>
+            <option value="Mengandung informasi menyesatkan / spam">Mengandung informasi menyesatkan / spam</option>
+            <option value="Membagikan data pribadi sensitif">Membagikan data pribadi sensitif</option>
+            <option value="Lainnya — perlu ditinjau guru">Lainnya — perlu ditinjau guru</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="report-note">Catatan Tambahan (Opsional)</label>
+          <input type="text" id="report-note" class="input" placeholder="Jelaskan singkat agar guru lebih cepat menindaklanjuti">
+        </div>
+        <div class="row" style="justify-content:flex-end;">
+          <button type="button" id="report-cancel" class="btn btn-secondary btn-sm">Batal</button>
+          <button type="submit" class="btn btn-warn btn-sm">Kirim Laporan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./js/pages/diskusi-page.js"></script>
+</body>
+</html>

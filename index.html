@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Smart Learning SMK</title>
+  <meta name="description" content="Platform pembelajaran adaptif Dasar-Dasar Jaringan Komputer untuk peserta didik kelas X SMK.">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/icon-192.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main id="main-content" class="page-main">
+    <div class="container stack" style="gap:24px;">
+      <section class="hero" aria-label="Pengantar Smart Learning SMK">
+        <div>
+          <span class="badge badge-primary">Kelas X SMK · Dasar-Dasar Jaringan Komputer</span>
+          <p id="hero-greeting" class="text-sm font-bold mt-2" style="margin:12px 0 2px;color:var(--accent-primary);"></p>
+          <h1 style="margin-top:4px;">Belajar Jaringan Secara Adaptif, Tenang, dan Sesuai Ritmemu</h1>
+          <p>Pilih format belajar favoritmu (teks, ilustrasi, atau video bertranskrip), rakit topologi lewat <strong>minigame drag &amp; drop</strong> langsung di browser, dan dapatkan petunjuk bertahap tanpa tekanan papan peringkat publik.</p>
+          <div class="row" id="hero-actions">
+            <button type="button" id="btn-start-diagnostic" class="btn btn-primary">Mulai Kuis Diagnostik Awal</button>
+            <a href="./materi.html" class="btn btn-secondary">Lihat Materi</a>
+          </div>
+          <div id="hero-status-note" class="text-sm text-muted mt-2"></div>
+        </div>
+        <div class="card card-compact" id="hero-status-card" style="background:var(--bg-subtle);">
+          <svg viewBox="0 0 540 215" role="img" aria-label="Animasi aliran paket data dari PC Client melalui Kabel UTP, Switch, dan Router menuju Internet" style="width:100%;height:auto;border-radius:12px;background:linear-gradient(135deg,#0f172a,#1e3a8a);border:1px solid var(--border-soft);">
+            <defs>
+              <linearGradient id="hwire" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#2dd4bf"/>
+              </linearGradient>
+            </defs>
+            <text x="20" y="30" fill="#99f6e4" font-family="ui-monospace, monospace" font-size="11" font-weight="700">SIMULASI ALIRAN PAKET DATA · LAN → WAN</text>
+            <line x1="65" y1="108" x2="475" y2="108" stroke="url(#hwire)" stroke-width="5" class="packet-flow-line" stroke-linecap="round"/>
+            <circle r="6" fill="#fde047">
+              <animateMotion dur="3.4s" repeatCount="indefinite" path="M 65 108 L 475 108"/>
+            </circle>
+            <g font-family="system-ui, sans-serif" text-anchor="middle" font-size="11" font-weight="700">
+              <rect x="26" y="76" width="76" height="64" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+              <text x="64" y="106" fill="#f8fafc">PC</text>
+              <text x="64" y="122" fill="#94a3b8" font-size="9" font-family="ui-monospace, monospace">Client</text>
+
+              <rect x="128" y="84" width="76" height="48" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+              <text x="166" y="106" fill="#f8fafc">UTP</text>
+              <text x="166" y="121" fill="#fde68a" font-size="9" font-family="ui-monospace, monospace">RJ-45</text>
+
+              <rect x="232" y="76" width="76" height="64" rx="12" fill="#1e293b" stroke="#818cf8" stroke-width="2"/>
+              <text x="270" y="106" fill="#f8fafc">Switch</text>
+              <text x="270" y="122" fill="#c7d2fe" font-size="9" font-family="ui-monospace, monospace">LAN L2</text>
+
+              <rect x="336" y="76" width="76" height="64" rx="12" fill="#0f766e" stroke="#5eead4" stroke-width="2"/>
+              <text x="374" y="106" fill="#f8fafc">Router</text>
+              <text x="374" y="122" fill="#ccfbf1" font-size="9" font-family="ui-monospace, monospace">Gateway</text>
+
+              <rect x="440" y="76" width="74" height="64" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+              <text x="477" y="106" fill="#f8fafc">Internet</text>
+              <text x="477" y="122" fill="#bae6fd" font-size="9" font-family="ui-monospace, monospace">WAN</text>
+            </g>
+            <text x="270" y="182" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11.5">Rakit jalur ini di Minigame Simulasi Topologi &amp; uji paket Ping langsung!</text>
+          </svg>
+          <div class="row-between mt-2">
+            <a href="./simulasi.html" class="text-xs font-bold">Mainkan Minigame Topologi →</a>
+            <a href="./assets/pdf/ringkasan-jaringan.pdf" download class="text-xs font-bold">Unduh PDF (~13 KB)</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Langkah perjalanan belajar" class="grid grid-4">
+        <a href="./index.html" class="journey-step" style="color:inherit;text-decoration:none;">
+          <span class="journey-num">1</span>
+          <div><strong class="text-sm">Cek Awal</strong><div class="text-xs text-muted">Kuis diagnostik 1 menit untuk memilih format awal.</div></div>
+        </a>
+        <a href="./materi.html" class="journey-step" style="color:inherit;text-decoration:none;">
+          <span class="journey-num">2</span>
+          <div><strong class="text-sm">Pahami Materi</strong><div class="text-xs text-muted">Teks, ilustrasi, video hemat kuota, &amp; contoh soal.</div></div>
+        </a>
+        <a href="./simulasi.html" class="journey-step" style="color:inherit;text-decoration:none;">
+          <span class="journey-num">3</span>
+          <div><strong class="text-sm">Minigame Lab</strong><div class="text-xs text-muted">Seret perangkat, uji ping, &amp; hint bertahap.</div></div>
+        </a>
+        <a href="./progres.html" class="journey-step" style="color:inherit;text-decoration:none;">
+          <span class="journey-num">4</span>
+          <div><strong class="text-sm">Progres Privat</strong><div class="text-xs text-muted">Tanpa ranking publik; naik jalur sesuai ritmemu.</div></div>
+        </a>
+      </section>
+
+      <section aria-labelledby="topics-heading">
+        <div class="row-between mb-2">
+          <div>
+            <h2 id="topics-heading" style="margin:0;font-size:1.3rem;">Topik Pembelajaran</h2>
+            <p class="text-sm text-muted" style="margin:2px 0 0;">Progres dan jalur adaptif dihitung privat untuk masing-masing topik.</p>
+          </div>
+          <a href="./progres.html" class="btn btn-secondary btn-sm">Progres Saya</a>
+        </div>
+        <div class="grid grid-3" id="topics-grid"></div>
+      </section>
+
+      <section class="grid grid-2" aria-label="Fitur pendukung pembelajaran">
+        <article class="card">
+          <span class="badge badge-calm">Ramah Siswa &amp; Aksesibel</span>
+          <h2 class="card-title mt-1">Umpan Balik Empatik &amp; Pengingat Jeda</h2>
+          <p class="text-sm text-muted">Saat mengalami 2 kali salah berturut-turut, sistem tidak menghukum dengan warna merah keras—melainkan menampilkan dukungan hangat, petunjuk otomatis (Hint 1), dan opsi jeda 2 menit. Pengatur waktu aktif juga mengingatkan istirahat mata tiap 20–30 menit.</p>
+          <a href="./simulasi.html" class="btn btn-calm btn-sm mt-1">Coba Simulasi Topologi</a>
+        </article>
+        <article class="card">
+          <span class="badge badge-warn">Aman &amp; Berintegritas</span>
+          <h2 class="card-title mt-1">Evaluasi Hibrida &amp; Forum Anonim Terlindungi</h2>
+          <p class="text-sm text-muted">Bertanya di forum bisa dilakukan secara anonim di hadapan sesama siswa, sementara setiap evaluasi uraian dilengkapi kotak sumber rujukan dan diverifikasi langsung oleh guru melalui Dasbor Guru.</p>
+          <div class="row mt-1">
+            <a href="./evaluasi.html" class="btn btn-secondary btn-sm">Evaluasi Hibrida</a>
+            <a href="./diskusi.html" class="btn btn-secondary btn-sm">Forum Aman</a>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <!-- Modal Kuis Diagnostik Awal -->
+  <div id="diagnostic-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="diag-title">
+    <div class="modal-panel">
+      <div class="row-between">
+        <span class="badge badge-primary">Kuis Diagnostik Awal</span>
+        <span id="diag-step-label" class="text-xs font-bold text-muted">1 / 3</span>
+      </div>
+      <h2 id="diag-title" class="card-title mt-1">Kenali Titik Awal &amp; Format Belajar Favoritmu</h2>
+      <div class="progress-track mt-1 mb-2"><div id="diag-progress-bar" class="progress-fill" style="width:33%;"></div></div>
+      <div id="diag-body"></div>
+      <div class="row-between mt-3">
+        <button type="button" class="btn btn-secondary btn-sm" id="diag-close-btn">Tutup</button>
+        <div class="row">
+          <button type="button" class="btn btn-secondary btn-sm hidden" id="diag-prev-btn">Sebelumnya</button>
+          <button type="button" class="btn btn-primary btn-sm" id="diag-next-btn">Lanjut</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/pages/index-page.js"></script>
+</body>
+</html>

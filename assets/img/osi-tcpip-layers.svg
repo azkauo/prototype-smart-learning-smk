@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" role="img" aria-labelledby="tosi dosi">
+  <title id="tosi">Perbandingan Model OSI 7 Layer dan Model TCP/IP 4 Layer</title>
+  <desc id="dosi">Pemetaan lapisan 7 sampai 1 pada Model OSI ke 4 lapisan Model TCP/IP beserta contoh protokol dan perangkat.</desc>
+  <rect width="880" height="390" rx="18" fill="#F8FAFC"/>
+  <text x="440" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Perbandingan Model OSI (7 Layer) vs TCP/IP (4 Layer)</text>
+
+  <!-- Header kolom -->
+  <text x="200" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">MODEL OSI (Konseptual)</text>
+  <text x="492" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F766E">MODEL TCP/IP (Praktik Internet)</text>
+  <text x="735" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#334155">PDU &amp; Contoh Utama</text>
+
+  <!-- OSI 7..1 -->
+  <g font-family="system-ui, sans-serif" font-size="13" font-weight="700">
+    <rect x="44" y="76" width="312" height="36" rx="8" fill="#DBEAFE" stroke="#3B82F6"/>
+    <text x="60" y="99" fill="#1E3A8A">7. Application</text>
+
+    <rect x="44" y="118" width="312" height="36" rx="8" fill="#DBEAFE" stroke="#3B82F6"/>
+    <text x="60" y="141" fill="#1E3A8A">6. Presentation</text>
+
+    <rect x="44" y="160" width="312" height="36" rx="8" fill="#DBEAFE" stroke="#3B82F6"/>
+    <text x="60" y="183" fill="#1E3A8A">5. Session</text>
+
+    <rect x="44" y="206" width="312" height="36" rx="8" fill="#E0E7FF" stroke="#6366F1"/>
+    <text x="60" y="229" fill="#312E81">4. Transport</text>
+
+    <rect x="44" y="252" width="312" height="36" rx="8" fill="#CCFBF1" stroke="#14B8A6"/>
+    <text x="60" y="275" fill="#115E59">3. Network</text>
+
+    <rect x="44" y="298" width="312" height="36" rx="8" fill="#FEF3C7" stroke="#F59E0B"/>
+    <text x="60" y="321" fill="#78350F">2. Data Link</text>
+
+    <rect x="44" y="340" width="312" height="36" rx="8" fill="#FEF3C7" stroke="#F59E0B"/>
+    <text x="60" y="363" fill="#78350F">1. Physical</text>
+  </g>
+
+  <!-- TCP/IP 4..1 -->
+  <g font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="382" y="76" width="220" height="120" rx="10" fill="#2563EB"/>
+    <text x="492" y="131" fill="#FFFFFF">4. Application</text>
+    <text x="492" y="151" font-size="11" font-weight="500" fill="#DBEAFE">(Gabungan OSI 5, 6, 7)</text>
+
+    <rect x="382" y="206" width="220" height="36" rx="8" fill="#4F46E5"/>
+    <text x="492" y="229" fill="#FFFFFF">3. Transport</text>
+
+    <rect x="382" y="252" width="220" height="36" rx="8" fill="#0D9488"/>
+    <text x="492" y="275" fill="#FFFFFF">2. Internet</text>
+
+    <rect x="382" y="298" width="220" height="78" rx="10" fill="#D97706"/>
+    <text x="492" y="333" fill="#FFFFFF">1. Network Access</text>
+    <text x="492" y="352" font-size="11" font-weight="500" fill="#FEF3C7">(Gabungan OSI 1 &amp; 2)</text>
+  </g>
+
+  <!-- Contoh & PDU -->
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#0F172A">
+    <rect x="624" y="76" width="218" height="120" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="638" y="102" font-weight="700" fill="#1D4ED8">PDU: Data</text>
+    <text x="638" y="124">• HTTP/HTTPS, DNS, FTP</text>
+    <text x="638" y="144">• Enkripsi TLS/SSL (L6)</text>
+    <text x="638" y="164">• Sesi &amp; aplikasi pengguna</text>
+
+    <rect x="624" y="206" width="218" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="638" y="228"><tspan font-weight="700" fill="#4338CA">Segment:</tspan> TCP, UDP, Port</text>
+
+    <rect x="624" y="252" width="218" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="638" y="274"><tspan font-weight="700" fill="#0F766E">Packet:</tspan> IPv4/IPv6, Router</text>
+
+    <rect x="624" y="298" width="218" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="638" y="324"><tspan font-weight="700" fill="#B45309">Frame (L2):</tspan> MAC, Switch, Wi-Fi</text>
+    <text x="638" y="348"><tspan font-weight="700" fill="#B45309">Bit (L1):</tspan> UTP, Fiber Optik, Hub</text>
+  </g>
+</svg>

@@ -1,0 +1,684 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "slug": "topologi-jaringan",
+      "title": "Arsitektur & Topologi Jaringan Dasar",
+      "short_title": "Topologi Dasar",
+      "description": "Memahami pengertian jaringan komputer, jenis LAN/MAN/WAN/PAN, topologi fisik (Bus, Star, Ring, Mesh, Tree), dan alur PC Client → Kabel UTP → Switch → Router → Internet.",
+      "order_index": 1,
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Menjelaskan pengertian jaringan komputer secara runtut.",
+        "Mengidentifikasi perangkat utama jaringan (PC Client, Kabel UTP, Hub, Switch, Router, Access Point).",
+        "Membedakan jenis jaringan komputer berdasarkan cakupan wilayah (PAN, LAN, MAN, dan WAN).",
+        "Membandingkan kelebihan dan kekurangan topologi Star, Bus, Ring, Mesh, dan Tree.",
+        "Menyelesaikan permasalahan sederhana terkait koneksi jaringan laboratorium."
+      ],
+      "worked_example": {
+        "title": "Contoh Soal Terjawab (Worked Example): Jalur Koneksi Lab",
+        "question": "Di sebuah laboratorium SMK ada 10 komputer baru yang belum bisa saling berbagi file maupun membuka Internet. Perangkat apa saja yang perlu dipasang dan bagaimana alurnya?",
+        "steps": [
+          "Langkah 1 (Identifikasi kebutuhan lokal): 10 komputer berada di satu ruangan yang sama sehingga membentuk jaringan lokal (LAN).",
+          "Langkah 2 (Hubungkan secara fisik & lokal): Sambungkan masing-masing PC Client memakai Kabel UTP (RJ-45) menuju satu Switch sebagai pusat LAN.",
+          "Langkah 3 (Buka akses ke luar/Internet): Karena Switch hanya bekerja di dalam LAN, sambungkan Switch ke Router (Default Gateway), lalu hubungkan Router ke jalur ISP/Internet (WAN)."
+        ],
+        "answer_summary": "Alur akhir: PC Client → Kabel UTP → Switch (LAN) → Router (Gateway) → Internet (WAN). Analogi: seperti siswa di kelas (PC) melewati lorong (UTP) ke pusat kelas (Switch), lalu keluar lewat gerbang sekolah (Router) menuju jalan kota (Internet)."
+      },
+      "pdf_summary_path": "./assets/pdf/ringkasan-jaringan.pdf",
+      "pdf_size_label": "~13 KB (Luring)",
+      "is_published": true,
+      "thumbnail": "./assets/img/topology-overview.svg",
+      "video": {
+        "title": "Alur Paket Data: Dari PC Client ke Internet",
+        "duration_label": "03:20",
+        "duration_seconds": 200,
+        "transcript_vtt": "./assets/vtt/dasar-jaringan.vtt",
+        "resolutions": [
+          { "id": "360p", "label": "360p Hemat Kuota", "estimate": "~4,2 MB", "bitrate": "170 kbps" },
+          { "id": "720p", "label": "720p Jernih (Wi-Fi)", "estimate": "~14,8 MB", "bitrate": "600 kbps" }
+        ],
+        "external_urls": { "360p": "", "720p": "" },
+        "scenes": [
+          { "start": 0, "end": 35, "title": "1. Titik Awal: PC Client", "caption": "Setiap perangkat pengguna seperti PC atau laptop di lab memiliki NIC (kartu jaringan) dan alamat IP privat.", "highlight": ["pc"] },
+          { "start": 35, "end": 75, "title": "2. Jalur Fisik: Kabel UTP", "caption": "Kabel UTP Cat5e/Cat6 dengan konektor RJ-45 membawa sinyal listrik dari PC menuju port Switch.", "highlight": ["pc", "utp"] },
+          { "start": 75, "end": 120, "title": "3. Penghubung LAN: Switch", "caption": "Switch meneruskan frame di jaringan lokal (LAN) memakai alamat MAC sehingga semua komputer lab saling terhubung.", "highlight": ["pc", "utp", "switch"] },
+          { "start": 120, "end": 160, "title": "4. Gerbang Keluar: Router (Gateway)", "caption": "Router membaca alamat IP tujuan dan menghubungkan jaringan lokal (LAN) ke jaringan luar melalui alamat default gateway.", "highlight": ["switch", "router"] },
+          { "start": 160, "end": 200, "title": "5. Jaringan Luas: Internet (WAN)", "caption": "Melalui ISP, paket data mencapai server tujuan di Internet lalu balasan kembali melewati rute yang sama.", "highlight": ["pc", "utp", "switch", "router", "internet"] }
+        ]
+      },
+      "materials": [
+        {
+          "id": 101,
+          "topic_id": 1,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "Komponen Utama Jaringan & Perbandingan Hub, Switch, Router",
+          "content_html": "<p>Ketika kamu membuka situs web dari komputer laboratorium SMK, data melewati urutan perangkat terstruktur:</p><ol><li><strong>PC Client (Perangkat Akhir):</strong> Komputer, laptop, atau ponsel dengan antarmuka jaringan (NIC) dan IP lokal seperti <code>192.168.10.12</code>.</li><li><strong>Kabel UTP (Media Transmisi):</strong> Kabel <em>Unshielded Twisted Pair</em> (Cat5e/Cat6) dengan konektor <strong>RJ-45</strong>.</li><li><strong>Hub vs Switch (Penghubung LAN):</strong> <em>Hub</em> meneruskan sinyal ke <strong>semua port</strong> sekaligus (boros bandwidth &amp; rawan tabrakan data). <strong>Switch</strong> bekerja di <em>Layer 2</em> memakai <strong>alamat MAC</strong> sehingga data hanya dikirim ke port tujuan yang tepat.</li><li><strong>Router (Gateway):</strong> Bekerja di <em>Layer 3</em> memakai <strong>alamat IP</strong> untuk menghubungkan LAN sekolah ke jaringan ISP/WAN sekaligus menjalankan NAT.</li><li><strong>Internet (WAN):</strong> Jaringan global lintas kota dan negara melalui penyedia layanan Internet (ISP).</li></ol><div class=\"callout-info\"><strong>Urutan emas:</strong> <code>PC Client → Kabel UTP → Switch (LAN) → Router (Gateway) → Internet (WAN)</code>.</div>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Kemendikbudristek (2022). Dasar-Dasar TJKT Kelas X SMK & Cisco Networking Academy.",
+          "is_required": true,
+          "order_index": 1,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 102,
+          "topic_id": 1,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "Pengertian Jaringan & Cakupan Wilayah (PAN, LAN, MAN, WAN)",
+          "content_html": "<p><strong>Jaringan komputer</strong> adalah kumpulan dua atau lebih perangkat yang saling terhubung melalui media transmisi untuk berbagi data, informasi, dan sumber daya (printer, file, maupun Internet).</p><ul><li><strong>PAN (<em>Personal Area Network</em>):</strong> Jaringan jarak sangat dekat di sekitar individu (~10 m), contoh: Bluetooth ponsel ke headset.</li><li><strong>LAN (<em>Local Area Network</em>):</strong> Jaringan lokal dalam satu ruangan, lab SMK, rumah, atau gedung sekolah.</li><li><strong>MAN (<em>Metropolitan Area Network</em>):</strong> Gabungan beberapa LAN dalam satu wilayah kota/kabupaten, mis. antar-gedung dinas atau kampus dalam satu kota.</li><li><strong>WAN (<em>Wide Area Network</em>):</strong> Jaringan luas lintas kota, pulau, hingga negara. Contoh terbesar WAN adalah <strong>Internet</strong>.</li></ul>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Kemendikbudristek (2022). Dasar-Dasar TJKT Kelas X SMK — Jenis-Jenis Jaringan.",
+          "is_required": true,
+          "order_index": 2,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 105,
+          "topic_id": 1,
+          "format_type": "text",
+          "tier_level": "menengah",
+          "title": "Jenis Topologi Fisik: Bus, Star, Ring, Mesh, dan Tree",
+          "content_html": "<p>Topologi menggambarkan tata letak fisik maupun logis hubungan antarperangkat dalam jaringan:</p><ul><li><strong>Star (Bintang):</strong> Semua PC terhubung ke satu pusat (Switch). <em>Kelebihan:</em> jika 1 kabel PC putus, PC lain tetap jalan. <em>Kekurangan:</em> jika Switch pusat mati, seluruh LAN terhenti.</li><li><strong>Bus:</strong> Semua perangkat berbagi satu kabel utama (<em>backbone</em>). Murah, namun satu kerusakan kabel utama memutus seluruh jaringan.</li><li><strong>Ring (Cincin):</strong> Setiap node terhubung ke dua node tetangga membentuk lingkaran; data mengalir berurutan.</li><li><strong>Mesh:</strong> Setiap node memiliki jalur ganda/langsung ke node lain. Sangat andal (minim <em>downtime</em>) untuk backbone ISP/data center, tetapi biaya kabel tinggi.</li><li><strong>Tree (Pohon):</strong> Gabungan hierarkis beberapa topologi Star yang dihubungkan ke Switch/backbone pusat — umum dipakai di gedung sekolah bertingkat.</li></ul>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Cisco Networking Academy — Networking Basics & Kurose & Ross (2021).",
+          "is_required": false,
+          "order_index": 3,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 106,
+          "topic_id": 1,
+          "format_type": "text",
+          "tier_level": "lanjutan",
+          "title": "Segmentasi Lab & Peran Tabel MAC vs Tabel Routing",
+          "content_html": "<p>Pada sekolah dengan banyak ruang laboratorium, administrator kerap memisahkan tiap lab ke subnet berbeda (mis. Lab-1 <code>192.168.10.0/24</code> dan Lab-2 <code>192.168.20.0/24</code>) agar lalu lintas broadcast tetap ringan dan aman.</p><ul><li><strong>Tabel MAC (Switch):</strong> Mencatat pasangan <em>port ↔ alamat MAC</em> untuk pengiriman frame cepat di dalam satu LAN.</li><li><strong>Tabel Routing (Router):</strong> Mencatat <em>network tujuan ↔ next hop</em> untuk meneruskan paket antar-subnet dan ke Internet.</li></ul>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Kurose, J. F., & Ross, K. W. (2021). Computer Networking: A Top-Down Approach.",
+          "is_required": false,
+          "order_index": 4,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 103,
+          "topic_id": 1,
+          "format_type": "illustration",
+          "tier_level": "dasar",
+          "title": "Diagram Alur PC Client → Switch → Router → Internet",
+          "content_html": "<p>Perhatikan batas <strong>Zona LAN (jaringan lokal lab)</strong> dan <strong>Zona WAN (jaringan luar/Internet)</strong>. Router berperan sebagai jembatan sekaligus menjalankan NAT agar 24 PC lab bisa berbagi satu IP publik ISP.</p>",
+          "media_url": "./assets/img/topology-overview.svg",
+          "image_alt": "Diagram topologi jaringan dasar dari PC Client melalui kabel UTP ke Switch pada zona LAN, lalu ke Router Gateway menuju awan Internet WAN.",
+          "transcript_text": null,
+          "source_reference": "Modul Visual Internal TKJ — Bapak Hendra Wijaya, S.Kom.",
+          "is_required": true,
+          "order_index": 5,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 104,
+          "topic_id": 1,
+          "format_type": "video",
+          "tier_level": "dasar",
+          "title": "Video Interaktif: Perjalanan Paket Data ke Internet",
+          "content_html": "<p>Pilih <strong>360p Hemat Kuota</strong> saat memakai kuota seluler, atau <strong>720p</strong> di Wi-Fi sekolah.</p>",
+          "media_url": "./assets/vtt/dasar-jaringan.vtt",
+          "transcript_text": "[00:00] Halo kelas X! Mari ikuti perjalanan satu permintaan web dari komputer laboratorium menuju Internet.\n[00:35] Pertama, PC Client mengubah permintaan menjadi paket data dan mengirimkannya melalui Kabel UTP berkonektor RJ-45.\n[01:15] Sinyal diterima oleh Switch. Switch menghubungkan semua komputer di satu ruangan LAN menggunakan alamat MAC.\n[02:00] Karena server tujuan berada di luar sekolah, paket diteruskan ke Router yang berperan sebagai Default Gateway.\n[02:40] Router menerjemahkan alamat privat menjadi alamat publik ISP dan mengirim paket ke Internet (WAN).",
+          "source_reference": "Smart Learning SMK — Materi Audio-Visual Ringkas.",
+          "is_required": true,
+          "order_index": 6,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        }
+      ],
+      "references": [
+        { "title": "Buku Dasar-Dasar TJKT Kelas X SMK (Kurikulum Merdeka)", "publisher": "Kemendikbudristek RI", "note": "Arsitektur jaringan, perangkat keras, dan jenis jaringan LAN/MAN/WAN", "url": "https://buku.kemdikbud.go.id/" },
+        { "title": "Cisco Networking Academy — Networking Basics", "publisher": "Cisco NetAcad", "note": "Konsep Switch, Router, dan alur paket data", "url": "https://www.netacad.com/" }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "model-osi-tcpip",
+      "title": "Model OSI 7 Layer & TCP/IP",
+      "short_title": "OSI & TCP/IP",
+      "description": "Memahami cara kerja komunikasi jaringan secara berlapis melalui Model OSI 7 Layer (konseptual), Model TCP/IP 4 Layer (praktik Internet), PDU, serta proses enkapsulasi.",
+      "order_index": 2,
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Menyebutkan 7 lapisan Model OSI secara berurutan dari Layer 1 (Physical) hingga Layer 7 (Application).",
+        "Memetakan 7 Layer OSI ke dalam 4 Layer Model TCP/IP.",
+        "Mengenali istilah PDU pada tiap lapisan (Bit, Frame, Packet, Segment, Data).",
+        "Menjelaskan manfaat model berlapis saat melakukan troubleshooting jaringan."
+      ],
+      "worked_example": {
+        "title": "Contoh Soal Terjawab (Worked Example): Melacak Masalah Berdasarkan Layer",
+        "question": "Siswa bisa melakukan ping ke 8.8.8.8 tetapi tidak bisa membuka https://kemdikbud.go.id di browser. Layer mana yang kemungkinan bermasalah?",
+        "steps": [
+          "Langkah 1: Ping ke IP 8.8.8.8 berhasil → artinya Layer 1 (kabel/fisik), Layer 2 (MAC/Switch), dan Layer 3 (IP/Router) bekerja normal.",
+          "Langkah 2: Masalah muncul saat menerjemahkan nama domain kemdikbud.go.id atau saat komunikasi HTTPS di browser.",
+          "Langkah 3: DNS dan HTTP/HTTPS berada di Layer 7 (Application) / TCP/IP Application Layer — jadi periksa DNS atau firewall browser."
+        ],
+        "answer_summary": "Layer 1–3 aman; fokus pemeriksaan diarahkan ke Layer 7 (Application), khususnya layanan DNS atau aturan HTTPS."
+      },
+      "pdf_summary_path": "./assets/pdf/ringkasan-jaringan.pdf",
+      "pdf_size_label": "~13 KB (Luring)",
+      "is_published": true,
+      "thumbnail": "./assets/img/osi-tcpip-layers.svg",
+      "video": {
+        "title": "Ringkasan Lapisan OSI 7 Layer & TCP/IP 4 Layer",
+        "duration_label": "02:30",
+        "duration_seconds": 150,
+        "transcript_vtt": "./assets/vtt/dasar-jaringan.vtt",
+        "resolutions": [
+          { "id": "360p", "label": "360p Hemat Kuota", "estimate": "~3,2 MB", "bitrate": "170 kbps" },
+          { "id": "720p", "label": "720p Jernih (Wi-Fi)", "estimate": "~11,5 MB", "bitrate": "600 kbps" }
+        ],
+        "external_urls": { "360p": "", "720p": "" },
+        "scenes": [
+          { "start": 0, "end": 50, "title": "1. Layer 7–5: Application, Presentation, Session", "caption": "Di TCP/IP ketiganya digabung menjadi Application Layer tempat HTTP/HTTPS, DNS, dan enkripsi TLS bekerja.", "highlight": ["pc"] },
+          { "start": 50, "end": 100, "title": "2. Layer 4–3: Transport & Network", "caption": "Transport (TCP/UDP + Port) membentuk Segment, lalu Network (IP + Router) membentuk Packet lintas jaringan.", "highlight": ["switch", "router"] },
+          { "start": 100, "end": 150, "title": "3. Layer 2–1: Data Link & Physical", "caption": "Data Link (MAC + Switch) membentuk Frame, sedangkan Physical mengirim Bit listrik/cahaya melalui kabel UTP atau Fiber.", "highlight": ["pc", "utp", "switch", "router", "internet"] }
+        ]
+      },
+      "materials": [
+        {
+          "id": 401,
+          "topic_id": 2,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "7 Layer Model OSI dari Bawah ke Atas (Layer 1 → 7)",
+          "content_html": "<p>Model <strong>OSI (<em>Open Systems Interconnection</em>)</strong> adalah kerangka konseptual 7 lapisan agar komunikasi antarperangkat dari vendor berbeda bisa dipahami dengan bahasa yang sama (sumber: Cloudflare Learning Center):</p><ol><li><strong>Physical (L1):</strong> Mengirim <em>bit</em> berupa sinyal listrik, cahaya, atau radio (kabel UTP, Fiber Optik, Hub, NIC).</li><li><strong>Data Link (L2):</strong> Transfer data antar-node dalam satu LAN; membentuk <em>frame</em> memakai <strong>alamat MAC</strong> (Switch, Wi-Fi, Ethernet).</li><li><strong>Network (L3):</strong> Pengalamatan logis <strong>IP</strong> dan pemilihan rute (<em>routing</em>) antarjaringan berbeda; membentuk <em>packet</em> (Router, IPv4/IPv6, ICMP).</li><li><strong>Transport (L4):</strong> Komunikasi <em>end-to-end</em>, keandalan, dan nomor port; membentuk <em>segment</em> (TCP, UDP).</li><li><strong>Session (L5):</strong> Membuka, menjaga, dan menutup sesi komunikasi antaraplikasi (RPC, NetBIOS).</li><li><strong>Presentation (L6):</strong> Penerjemahan format, kompresi, dan enkripsi data (SSL/TLS, JPEG, ASCII).</li><li><strong>Application (L7):</strong> Lapisan terdekat ke pengguna tempat aplikasi jaringan berjalan (HTTP/HTTPS, DNS, SMTP, FTP).</li></ol><div class=\"callout-info\"><strong>Jembatan keledai L7 → L1:</strong> <em>All People Seem To Need Data Processing</em> (Application, Presentation, Session, Transport, Network, Data Link, Physical).</div>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Cloudflare Learning Center — What is the OSI Model?",
+          "is_required": true,
+          "order_index": 1,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 402,
+          "topic_id": 2,
+          "format_type": "text",
+          "tier_level": "menengah",
+          "title": "Pemetaan Model TCP/IP 4 Layer & Proses Enkapsulasi",
+          "content_html": "<p>Internet modern pada praktiknya berjalan di atas <strong>Model TCP/IP (4 lapisan)</strong> yang lebih ringkas:</p><ul><li><strong>Application (TCP/IP)</strong> = gabungan OSI Layer 5, 6, dan 7 (HTTP/HTTPS, DNS, SSH).</li><li><strong>Transport (TCP/IP)</strong> = setara OSI Layer 4 (TCP, UDP).</li><li><strong>Internet (TCP/IP)</strong> = setara OSI Layer 3 (IP, ICMP).</li><li><strong>Network Access / Link (TCP/IP)</strong> = gabungan OSI Layer 1 dan 2 (Ethernet, Wi-Fi, MAC, kabel fisik).</li></ul><p>Saat data dikirim, tiap lapisan membungkus data dengan header-nya sendiri (<strong>enkapsulasi</strong>: <code>Data → Segment → Packet → Frame → Bit</code>). Saat diterima, header dibuka kembali satu per satu (<strong>dekapsulasi</strong>).</p>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Cloudflare Learning Center — OSI vs TCP/IP Model.",
+          "is_required": true,
+          "order_index": 2,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 403,
+          "topic_id": 2,
+          "format_type": "illustration",
+          "tier_level": "dasar",
+          "title": "Diagram Perbandingan Model OSI 7 Layer vs TCP/IP 4 Layer",
+          "content_html": "<p>Gunakan diagram ini untuk mengingat padanan lapisan antara OSI dan TCP/IP beserta contoh protokol serta PDU-nya saat mengerjakan simulasi maupun troubleshooting.</p>",
+          "media_url": "./assets/img/osi-tcpip-layers.svg",
+          "image_alt": "Diagram pemetaan 7 lapisan Model OSI ke 4 lapisan Model TCP/IP lengkap dengan PDU Data, Segment, Packet, Frame, dan Bit.",
+          "transcript_text": null,
+          "source_reference": "Adaptasi Visual Cloudflare Learning Center — Smart Learning SMK.",
+          "is_required": true,
+          "order_index": 3,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 404,
+          "topic_id": 2,
+          "format_type": "video",
+          "tier_level": "dasar",
+          "title": "Video Ringkas: Memahami Lapisan OSI & TCP/IP",
+          "content_html": "<p>Tonton ringkasan visual hubungan tiap lapisan saat paket data dikirim dari komputer lab ke server web.</p>",
+          "media_url": "./assets/vtt/dasar-jaringan.vtt",
+          "transcript_text": "[00:00] Model OSI memiliki 7 lapisan konseptual, sementara Internet berjalan di atas Model TCP/IP yang punya 4 lapisan.\n[00:50] Layer 4 Transport mengatur TCP/UDP dan port; Layer 3 Network/Internet mengatur alamat IP dan routing.\n[01:40] Layer 2 Data Link memakai alamat MAC pada Switch, dan Layer 1 Physical mengirimkan bit melalui kabel UTP atau Fiber Optik.",
+          "source_reference": "Smart Learning SMK (2026).",
+          "is_required": true,
+          "order_index": 4,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        }
+      ],
+      "references": [
+        { "title": "What is the OSI Model?", "publisher": "Cloudflare Learning Center", "note": "Penjelasan 7 lapisan OSI & perannya dalam troubleshooting dan keamanan", "url": "https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/" },
+        { "title": "What is the TCP/IP Model?", "publisher": "Cloudflare Learning Center", "note": "Perbandingan arsitektur praktis 4 layer TCP/IP dengan OSI", "url": "https://www.cloudflare.com/learning/network-layer/what-is-tcp-ip/" }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "pengalamatan-ip",
+      "title": "Pengalamatan IP & Subnetting Dasar",
+      "short_title": "Alamat IP",
+      "description": "Mengenal struktur IPv4 (32-bit), rentang IP privat (RFC 1918), pengenalan IPv6 (128-bit & ULA RFC 4193), notasi CIDR (/24, /25, /26), DHCP, serta Default Gateway.",
+      "order_index": 3,
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Menjelaskan struktur 4 oktet alamat IPv4 (Network ID dan Host ID).",
+        "Membedakan rentang IP privat (RFC 1918) dan IP publik beserta peran NAT.",
+        "Menghitung jumlah host aktif pada subnet mask /24, /25, dan /26.",
+        "Mengenal perbedaan mendasar IPv4 (32-bit) dan IPv6 (128-bit, ULA fc00::/7)."
+      ],
+      "worked_example": {
+        "title": "Contoh Soal Terjawab (Worked Example): Host Aktif /24 & /25",
+        "question": "Ruang Lab A memakai 192.168.10.0/24. Jika dipecah menjadi dua subnet /25 untuk Lab-1 dan Lab-2, berapa host aktif di masing-masing lab?",
+        "steps": [
+          "Langkah 1: Pada /24, tersisa 8 bit host → 2^8 - 2 = 254 host aktif (192.168.10.1–.254).",
+          "Langkah 2: Prefiks /25 meminjam 1 bit host untuk network, sehingga tersisa 7 bit host.",
+          "Langkah 3: 2^7 = 128 total alamat per subnet; dikurangi Network ID dan Broadcast = 126 host aktif per lab."
+        ],
+        "answer_summary": "Subnet 1: .0–.127 (aktif .1–.126) dan Subnet 2: .128–.255 (aktif .129–.254). Masing-masing cukup untuk 126 komputer!"
+      },
+      "pdf_summary_path": "./assets/pdf/ringkasan-jaringan.pdf",
+      "pdf_size_label": "~13 KB (Luring)",
+      "is_published": true,
+      "thumbnail": "./assets/img/ip-addressing.svg",
+      "video": {
+        "title": "Memahami IPv4, Subnet Mask, CIDR, dan Default Gateway",
+        "duration_label": "02:30",
+        "duration_seconds": 150,
+        "transcript_vtt": "./assets/vtt/dasar-jaringan.vtt",
+        "resolutions": [
+          { "id": "360p", "label": "360p Hemat Kuota", "estimate": "~3,1 MB", "bitrate": "170 kbps" },
+          { "id": "720p", "label": "720p Jernih (Wi-Fi)", "estimate": "~11,2 MB", "bitrate": "600 kbps" }
+        ],
+        "external_urls": { "360p": "", "720p": "" },
+        "scenes": [
+          { "start": 0, "end": 50, "title": "1. Anatomi Alamat IPv4", "caption": "IPv4 terdiri dari 4 oktet desimal (0–255), contohnya 192.168.10.12 yang dibagi menjadi Network ID dan Host ID.", "highlight": ["pc"] },
+          { "start": 50, "end": 100, "title": "2. Subnet Mask & CIDR", "caption": "CIDR /24 (255.255.255.0) menyediakan 254 host aktif; /25 menyediakan 126 host; /26 menyediakan 62 host.", "highlight": ["pc", "utp", "switch"] },
+          { "start": 100, "end": 150, "title": "3. Gateway, NAT & IPv6", "caption": "Default Gateway adalah alamat LAN Router. Untuk masa depan, IPv6 128-bit mengatasi keterbatasan alamat IPv4.", "highlight": ["switch", "router", "internet"] }
+        ]
+      },
+      "materials": [
+        {
+          "id": 201,
+          "topic_id": 3,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "Struktur IPv4, IP Privat (RFC 1918), & NAT",
+          "content_html": "<p><strong>IPv4</strong> berukuran <strong>32 bit</strong> yang ditulis dalam 4 oktet desimal (0–255), contohnya <code>192.168.10.15</code>. Standar <strong>IETF RFC 1918</strong> menetapkan 3 blok <strong>IP Privat</strong> yang bebas dipakai di LAN tanpa terdaftar di Internet publik:</p><ul><li><code>10.0.0.0/8</code> (10.0.0.0 – 10.255.255.255) — organisasi/kampus besar (±16,7 juta host).</li><li><code>172.16.0.0/12</code> (172.16.0.0 – 172.31.255.255) — perusahaan menengah-besar.</li><li><code>192.168.0.0/16</code> (192.168.0.0 – 192.168.255.255) — rumah, lab sekolah, &amp; kantor kecil.</li></ul><p>Agar perangkat ber-IP privat dapat mengakses Internet, Router menjalankan <strong>NAT (<em>Network Address Translation</em>)</strong> yang menerjemahkan banyak IP privat ke IP publik ISP.</p>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "IETF RFC 1918 — Address Allocation for Private Internets.",
+          "is_required": true,
+          "order_index": 1,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 204,
+          "topic_id": 3,
+          "format_type": "text",
+          "tier_level": "menengah",
+          "title": "Notasi CIDR, Subnetting Praktis, & Pengenalan IPv6 (RFC 4193)",
+          "content_html": "<p><strong>CIDR (RFC 4632)</strong> menggantikan pembagian kelas kaku (A/B/C) dengan prefiks garis miring (<code>/24</code>, <code>/25</code>, <code>/26</code>) yang menunjukkan jumlah bit Network:</p><ul><li><code>/24</code> (<code>255.255.255.0</code>): 256 alamat → <strong>254 host aktif</strong>.</li><li><code>/25</code> (<code>255.255.255.128</code>): 128 alamat → <strong>126 host aktif</strong>.</li><li><code>/26</code> (<code>255.255.255.192</code>): 64 alamat → <strong>62 host aktif</strong>.</li><li><code>/30</code> (<code>255.255.255.252</code>): 4 alamat → <strong>2 host aktif</strong> (umum untuk tautan Router ke Router).</li></ul><p><strong>Mengenal IPv6:</strong> Panjangnya <strong>128 bit</strong> dalam notasi heksadesimal (contoh: <code>2001:db8::1</code>) untuk mengatasi habisnya alamat IPv4. Blok lokal privat di IPv6 disebut <strong>ULA (<em>Unique Local Address</em>, RFC 4193)</strong> dengan prefiks <code>fc00::/7</code> (praktiknya <code>fd00::/8</code>), dan ukuran subnet LAN standarnya adalah <code>/64</code>.</p>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "IETF RFC 4193 (IPv6 ULA) & RFC 4632 (CIDR) / DigitalOcean Networking Guide.",
+          "is_required": true,
+          "order_index": 2,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 202,
+          "topic_id": 3,
+          "format_type": "illustration",
+          "tier_level": "dasar",
+          "title": "Visual Pembagian Network ID dan Host ID",
+          "content_html": "<p>Gambar ini memisahkan identitas jaringan (Network ID) dan identitas perangkat (Host ID) pada alamat <code>192.168.10.15/24</code>.</p>",
+          "media_url": "./assets/img/ip-addressing.svg",
+          "image_alt": "Ilustrasi pembagian alamat IPv4 192.168.10.15/24 menjadi tiga oktet Network ID dan satu oktet Host ID.",
+          "transcript_text": null,
+          "source_reference": "Modul Visual Internal TKJ Kelas X SMK.",
+          "is_required": true,
+          "order_index": 3,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 203,
+          "topic_id": 3,
+          "format_type": "video",
+          "tier_level": "dasar",
+          "title": "Video Ringkas: IPv4, Subnet /24, dan Gateway",
+          "content_html": "<p>Tonton penjelasan visual mengenai pembagian alamat IP di lab sekolah dan fungsi DNS saat mengetik alamat situs.</p>",
+          "media_url": "./assets/vtt/dasar-jaringan.vtt",
+          "transcript_text": "[00:00] Alamat IPv4 terdiri dari empat oktet angka dari nol sampai 255.\n[00:50] Dengan subnet mask 255.255.255.0 atau /24, tersedia 254 alamat host aktif.\n[01:40] CIDR /25 membagi jaringan menjadi 2 bagian masing-masing 126 host, sedangkan IPv6 128-bit disiapkan untuk masa depan.",
+          "source_reference": "Smart Learning SMK (2026).",
+          "is_required": true,
+          "order_index": 4,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        }
+      ],
+      "references": [
+        { "title": "IETF RFC 1918: Address Allocation for Private Internets", "publisher": "IETF", "note": "Standar rentang alamat IPv4 privat", "url": "https://datatracker.ietf.org/doc/html/rfc1918" },
+        { "title": "IETF RFC 4193: Unique Local IPv6 Unicast Addresses", "publisher": "IETF", "note": "Standar blok alamat lokal IPv6 fc00::/7", "url": "https://datatracker.ietf.org/doc/html/rfc4193" }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "media-transmisi",
+      "title": "Media Transmisi & Pengkabelan",
+      "short_title": "Media & Kabel",
+      "description": "Membandingkan UTP Cat5e vs Cat6, Fiber Optik Single-Mode (SMF) vs Multimode (MMF), Wi-Fi & WPA3, serta standar pengkabelan T568B (Straight-Through) dan T568A (Cross-Over).",
+      "order_index": 4,
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Membandingkan spesifikasi Cat5e vs Cat6 (kecepatan, bandwidth, dan batas jarak 100 m).",
+        "Membedakan Fiber Optik Multimode (MMF) dan Single-Mode (SMF) berdasarkan inti dan jarak.",
+        "Menghafalkan urutan warna kabel Straight-Through standar T568B (pin 1–8).",
+        "Menjelaskan keunggulan standar nirkabel Wi-Fi dengan keamanan WPA3."
+      ],
+      "worked_example": {
+        "title": "Contoh Soal Terjawab (Worked Example): Pilih Kabel Antargedung",
+        "question": "Sekolah ingin menghubungkan Gedung A dan Gedung B yang berjarak 450 meter di area terbuka. Sebaiknya memakai UTP Cat6 atau Fiber Optik?",
+        "steps": [
+          "Langkah 1: Batas jarak efektif kabel tembaga UTP (Cat5e/Cat6) adalah 100 meter per segmen.",
+          "Langkah 2: Jalur area terbuka juga rentan gangguan elektromagnetik (EMI) dan sambaran petir.",
+          "Langkah 3: Fiber Optik mengirim pulsa cahaya sehingga kebal EMI dan mampu menjangkau ratusan meter (MMF) hingga puluhan km (SMF)."
+        ],
+        "answer_summary": "Gunakan Fiber Optik (MMF/SMF via modul SFP) untuk tulang punggung antargedung 450 m, dan UTP Cat6 di dalam ruang lab."
+      },
+      "pdf_summary_path": "./assets/pdf/ringkasan-jaringan.pdf",
+      "pdf_size_label": "~13 KB (Luring)",
+      "is_published": true,
+      "thumbnail": "./assets/img/transmission-media.svg",
+      "video": {
+        "title": "Memilih Media Transmisi: UTP, Fiber Optik, atau Wi-Fi?",
+        "duration_label": "02:00",
+        "duration_seconds": 120,
+        "transcript_vtt": "./assets/vtt/dasar-jaringan.vtt",
+        "resolutions": [
+          { "id": "360p", "label": "360p Hemat Kuota", "estimate": "~2,6 MB", "bitrate": "170 kbps" },
+          { "id": "720p", "label": "720p Jernih (Wi-Fi)", "estimate": "~8,9 MB", "bitrate": "600 kbps" }
+        ],
+        "external_urls": { "360p": "", "720p": "" },
+        "scenes": [
+          { "start": 0, "end": 40, "title": "1. Kabel UTP (Cat5e vs Cat6)", "caption": "Cat5e hingga 1 Gbps (100 MHz); Cat6 10 Gbps jarak pendek (250 MHz). Jarak maksimum 100 meter.", "highlight": ["pc", "utp", "switch"] },
+          { "start": 40, "end": 80, "title": "2. Fiber Optik (MMF vs SMF)", "caption": "MMF berinti ~50–62,5 µm (LED/VCSEL) untuk antar-lantai; SMF berinti ~8–10 µm (laser) untuk jarak kilometer.", "highlight": ["router", "internet"] },
+          { "start": 80, "end": 120, "title": "3. Nirkabel (Wi-Fi & WPA3)", "caption": "Praktis untuk ponsel/laptop via Access Point. Gunakan enkripsi modern WPA3 (SAE) agar tahan serangan kata sandi.", "highlight": ["switch", "router"] }
+        ]
+      },
+      "materials": [
+        {
+          "id": 301,
+          "topic_id": 4,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "Kabel Tembaga UTP (Cat5e vs Cat6) & Standar T568B vs T568A",
+          "content_html": "<p>Kabel tembaga <strong>UTP</strong> menggunakan konektor RJ-45 dengan batas jarak <strong>100 meter (328 kaki)</strong> per segmen:</p><ul><li><strong>Cat5e:</strong> Mendukung hingga <strong>1 Gbps</strong> (bandwidth 100 MHz), cocok untuk jaringan standar ekonomis.</li><li><strong>Cat6:</strong> Bandwidth <strong>250 MHz</strong>, dilengkapi pemisah plastik internal (<em>spline</em>) penekan <em>crosstalk</em>; mendukung 1 Gbps hingga 100 m dan <strong>10 Gbps</strong> jarak pendek (±37–55 m).</li></ul><p><strong>Straight-Through vs Cross-Over:</strong></p><ul><li><strong>Straight-Through (kedua ujung T568B):</strong> Dipakai untuk perangkat <em>berbeda</em> (PC ↔ Switch, Switch ↔ Router). Urutan pin 1–8 T568B: <strong>Putih Oranye, Oranye, Putih Hijau, Biru, Putih Biru, Hijau, Putih Cokelat, Cokelat</strong>.</li><li><strong>Cross-Over (ujung 1 T568A, ujung 2 T568B):</strong> Dahulu dipakai untuk perangkat sejenis; perangkat modern kini banyak mendukung <em>Auto-MDI/MDIX</em>.</li></ul>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Cisco Networking Academy & ANSI/TIA-568 Structured Cabling Standard.",
+          "is_required": true,
+          "order_index": 1,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 304,
+          "topic_id": 4,
+          "format_type": "text",
+          "tier_level": "menengah",
+          "title": "Fiber Optik (MMF vs SMF) & Wi-Fi Modern",
+          "content_html": "<p><strong>Fiber Optik</strong> mengirim data sebagai pulsa cahaya sehingga <strong>kebal interferensi elektromagnetik (EMI)</strong>:</p><ul><li><strong>Multimode Fiber (MMF):</strong> Inti lebih besar (~50–62,5 µm), sumber cahaya LED/VCSEL, biaya transceiver lebih murah — ideal untuk <em>backbone</em> antar-rak/lantai (mis. hingga 550 m pada 10 Gbps OM4).</li><li><strong>Single-Mode Fiber (SMF):</strong> Inti sangat tipis (~8–10 µm), sumber cahaya laser presisi — untuk jarak jauh antarkampus, kota, hingga jaringan ISP (puluhan km).</li></ul><p><strong>Wi-Fi (IEEE 802.11):</strong> Berjalan lewat gelombang radio (2,4 GHz jangkauan lebih luas; 5 GHz lebih cepat dan minim gangguan). Untuk keamanan, hindari WEP/WPA lama dan aktifkan <strong>WPA2-AES</strong> atau <strong>WPA3 (SAE)</strong>.</p>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Cisco Cabling & Wireless Security Documentation (SFP/MMF/SMF/WPA3).",
+          "is_required": true,
+          "order_index": 2,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 302,
+          "topic_id": 4,
+          "format_type": "illustration",
+          "tier_level": "dasar",
+          "title": "Infografis Media Transmisi & Standar T568B",
+          "content_html": "<p>Bandingkan karakteristik ketiga media utama beserta urutan warna pin 1–8 kabel UTP standar <strong>T568B</strong>.</p>",
+          "media_url": "./assets/img/transmission-media.svg",
+          "image_alt": "Perbandingan UTP, Fiber Optik, dan Wi-Fi serta urutan warna kabel T568B dari pin 1 sampai pin 8.",
+          "transcript_text": null,
+          "source_reference": "Lembar Kerja Praktik Lab TKJ Kelas X.",
+          "is_required": true,
+          "order_index": 3,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 303,
+          "topic_id": 4,
+          "format_type": "video",
+          "tier_level": "dasar",
+          "title": "Video Ringkas: Kapan Memakai UTP vs Fiber Optik?",
+          "content_html": "<p>Penjelasan singkat skenario pemilihan kabel di sekolah dan perkantoran.</p>",
+          "media_url": "./assets/vtt/dasar-jaringan.vtt",
+          "transcript_text": "[00:00] Gunakan kabel UTP Cat5e/Cat6 untuk koneksi PC ke Switch dalam jarak maksimal 100 meter.\n[00:40] Pilih Fiber Optik Multimode untuk antar-lantai atau Single-Mode untuk jarak kilometer dan jalur ISP.\n[01:20] Gunakan Access Point Wi-Fi berkeamanan WPA3 untuk laptop dan ponsel siswa.",
+          "source_reference": "Smart Learning SMK (2026).",
+          "is_required": true,
+          "order_index": 4,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        }
+      ],
+      "references": [
+        { "title": "Cisco Networking Academy — Physical Layer & Cabling", "publisher": "Cisco NetAcad", "note": "Perbandingan Cat5e, Cat6, MMF/SMF Fiber, dan WPA3", "url": "https://www.netacad.com/" },
+        { "title": "ANSI/TIA-568 Structured Cabling Standard", "publisher": "TIA", "note": "Standar pengkabelan UTP T568A dan T568B", "url": "https://tiaonline.org/" }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "protokol-layanan",
+      "title": "Protokol & Layanan Jaringan",
+      "short_title": "Protokol & Port",
+      "description": "Memahami perjalanan permintaan web (client-server), perbedaan TCP vs UDP, fungsi HTTP/HTTPS, DNS, DHCP, SSH, FTP, serta nomor port layanan populer.",
+      "order_index": 5,
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Membedakan karakteristik TCP (3-way handshake, andal) dan UDP (ringan, cepat).",
+        "Menjelaskan peran nomor port sebagai alamat layanan di dalam satu komputer/server.",
+        "Mengidentifikasi layanan utama jaringan: DNS, DHCP, HTTP/HTTPS, SSH, FTP, dan ICMP.",
+        "Mengurutkan langkah yang terjadi ketika pengguna membuka situs web di browser."
+      ],
+      "worked_example": {
+        "title": "Contoh Soal Terjawab (Worked Example): TCP atau UDP?",
+        "question": "Mengapa mengunduh berkas tugas PDF memakai TCP sedangkan panggilan video/streaming langsung lebih sering memakai UDP?",
+        "steps": [
+          "Langkah 1: Berkas PDF tidak boleh rusak atau kehilangan satu byte pun → perlu jaminan pengiriman ulang dan urutan benar (TCP).",
+          "Langkah 2: Panggilan video membutuhkan latensi serendah mungkin; mengulang satu frame video yang terlambat justru membuat siaran tersendat.",
+          "Langkah 3: Karena itu, protokol cepat tanpa handshake (UDP) lebih ideal untuk streaming real-time, DNS ringan, dan game online."
+        ],
+        "answer_summary": "Gunakan TCP saat akurasi & urutan wajib (HTTP/HTTPS, SSH, FTP), dan UDP saat kecepatan/real-time lebih utama (streaming, VoIP, DNS, HTTP/3)."
+      },
+      "pdf_summary_path": "./assets/pdf/ringkasan-jaringan.pdf",
+      "pdf_size_label": "~13 KB (Luring)",
+      "is_published": true,
+      "thumbnail": "./assets/img/protocols-services.svg",
+      "video": {
+        "title": "TCP 3-Way Handshake, UDP, DNS, dan HTTP/HTTPS",
+        "duration_label": "02:30",
+        "duration_seconds": 150,
+        "transcript_vtt": "./assets/vtt/dasar-jaringan.vtt",
+        "resolutions": [
+          { "id": "360p", "label": "360p Hemat Kuota", "estimate": "~3,0 MB", "bitrate": "170 kbps" },
+          { "id": "720p", "label": "720p Jernih (Wi-Fi)", "estimate": "~10,9 MB", "bitrate": "600 kbps" }
+        ],
+        "external_urls": { "360p": "", "720p": "" },
+        "scenes": [
+          { "start": 0, "end": 50, "title": "1. DNS: Buku Telepon Internet", "caption": "Browser bertanya ke DNS (port 53, umumnya UDP) untuk menerjemahkan nama domain menjadi alamat IP server.", "highlight": ["pc", "router", "internet"] },
+          { "start": 50, "end": 100, "title": "2. TCP 3-Way Handshake", "caption": "Sebelum mengirim halaman web, Client & Server melakukan SYN → SYN-ACK → ACK agar koneksi andal.", "highlight": ["pc", "switch", "router"] },
+          { "start": 100, "end": 150, "title": "3. HTTP/HTTPS (Port 80/443)", "caption": "Browser mengirim request GET; server membalas status 200 OK beserta kode HTML/CSS/JS yang dienkripsi TLS pada HTTPS.", "highlight": ["pc", "utp", "switch", "router", "internet"] }
+        ]
+      },
+      "materials": [
+        {
+          "id": 501,
+          "topic_id": 5,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "TCP vs UDP & Nomor Port Layanan Populer",
+          "content_html": "<p>Jika <strong>alamat IP</strong> mengantar paket ke komputer yang tepat, maka <strong>nomor port</strong> (<code>0–65535</code>) mengantar paket ke <em>aplikasi/layanan</em> yang tepat di dalam komputer tersebut (sumber: MDN Web Docs).</p><ul><li><strong>TCP (<em>Transmission Control Protocol</em>):</strong> Andal &amp; berorientasi koneksi. Memakai <strong><em>3-way handshake</em> (SYN → SYN-ACK → ACK)</strong> sebelum mengirim data dan otomatis meminta kirim ulang jika ada paket hilang.</li><li><strong>UDP (<em>User Datagram Protocol</em>):</strong> Ringan &amp; tanpa koneksi (<em>fire-and-forget</em>). Sangat cepat untuk <em>streaming</em>, game online, VoIP, DNS, dan <strong>HTTP/3</strong> (QUIC).</li></ul><p><strong>Port Populer (<em>Well-Known Ports</em> 0–1023):</strong></p><ul><li><code>21</code> — <strong>FTP</strong> (transfer file; lebih aman gunakan SFTP port 22).</li><li><code>22</code> — <strong>SSH</strong> (kendali jarak jauh terenkripsi).</li><li><code>53</code> — <strong>DNS</strong> (penerjemah domain ↔ IP).</li><li><code>67 / 68</code> — <strong>DHCP</strong> (pemberian IP otomatis ke PC lab).</li><li><code>80</code> — <strong>HTTP</strong> (web belum terenkripsi) &amp; <code>443</code> — <strong>HTTPS</strong> (web terenkripsi TLS).</li></ul>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "MDN Web Docs — An overview of HTTP, TCP, UDP, and Ports.",
+          "is_required": true,
+          "order_index": 1,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 502,
+          "topic_id": 5,
+          "format_type": "text",
+          "tier_level": "menengah",
+          "title": "Perjalanan 1 Klik Website (Siklus Client-Server HTTP)",
+          "content_html": "<p>Saat kamu mengetik <code>https://example.com</code> di browser lalu menekan Enter:</p><ol><li><strong>DNS Lookup:</strong> Browser bertanya ke server DNS (UDP port 53) untuk mendapat alamat IP tujuan.</li><li><strong>TCP Handshake:</strong> Browser membuka jalur TCP ke port <code>443</code> (SYN → SYN-ACK → ACK).</li><li><strong>TLS Handshake:</strong> Jika HTTPS, klien dan server menyepakati kunci enkripsi agar data tidak bisa disadap.</li><li><strong>HTTP Request &amp; Response:</strong> Browser mengirim permintaan (mis. <code>GET /index.html</code>), lalu server membalas kode status (seperti <code>200 OK</code> atau <code>404 Not Found</code>) beserta isi halaman.</li></ol>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "MDN Web Docs — How the web works & An overview of HTTP.",
+          "is_required": true,
+          "order_index": 2,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 503,
+          "topic_id": 5,
+          "format_type": "illustration",
+          "tier_level": "dasar",
+          "title": "Infografis TCP Handshake vs UDP & Port Populer",
+          "content_html": "<p>Pelajari perbedaan alur koneksi TCP dan UDP beserta nomor port layanan yang paling sering ditemui di praktik lab TJKT.</p>",
+          "media_url": "./assets/img/protocols-services.svg",
+          "image_alt": "Diagram perbandingan TCP 3-way handshake dengan UDP serta daftar port 21, 22, 53, 67/68, 80, dan 443.",
+          "transcript_text": null,
+          "source_reference": "Adaptasi Visual MDN Web Docs — Smart Learning SMK.",
+          "is_required": true,
+          "order_index": 3,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 504,
+          "topic_id": 5,
+          "format_type": "video",
+          "tier_level": "dasar",
+          "title": "Video Ringkas: DNS, TCP, dan HTTP/HTTPS",
+          "content_html": "<p>Ringkasan singkat bagaimana sebuah alamat situs web diterjemahkan dan dimuat secara aman di browser.</p>",
+          "media_url": "./assets/vtt/dasar-jaringan.vtt",
+          "transcript_text": "[00:00] DNS menerjemahkan nama domain ke alamat IP server melalui port 53.\n[00:50] TCP membangun koneksi andal lewat tiga tahap: SYN, SYN-ACK, dan ACK.\n[01:40] Browser kemudian meminta halaman web melalui HTTP (port 80) atau HTTPS terenkripsi (port 443).",
+          "source_reference": "Smart Learning SMK (2026).",
+          "is_required": true,
+          "order_index": 4,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        }
+      ],
+      "references": [
+        { "title": "MDN Web Docs — An overview of HTTP", "publisher": "Mozilla (MDN)", "note": "Siklus request-response, status code, dan hubungan HTTP dengan TCP/UDP", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" },
+        { "title": "MDN Web Docs — How the web works", "publisher": "Mozilla (MDN)", "note": "Model client-server, paket data, DNS, dan rendering browser", "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "keamanan-troubleshooting",
+      "title": "Keamanan Dasar & Troubleshooting",
+      "short_title": "Keamanan & Diag",
+      "description": "Mengenal ancaman jaringan umum, perlindungan dasar (WPA3, Firewall, HTTPS/TLS), serta 4 perintah diagnostik praktis (ipconfig, ping, nslookup, tracert).",
+      "order_index": 6,
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Mengidentifikasi ancaman jaringan dasar (phishing, malware, penyadapan Wi-Fi terbuka).",
+        "Menerapkan prinsip keamanan dasar: WPA3, Firewall, HTTPS/TLS, dan kata sandi kuat.",
+        "Menggunakan perintah ipconfig, ping, nslookup, dan tracert sesuai alur diagnostik.",
+        "Menganalisis hasil ping berhasil ke IP tetapi gagal ke nama domain."
+      ],
+      "worked_example": {
+        "title": "Contoh Soal Terjawab (Worked Example): Mendiagnosis Gangguan Lab",
+        "question": "PC-05 gagal membuka website, namun ping 8.8.8.8 berhasil mendapat balasan (Reply). Apa langkah diagnostik berikutnya?",
+        "steps": [
+          "Langkah 1: Ping ke IP 8.8.8.8 berhasil → koneksi kabel UTP, Switch, Router Gateway, dan jalur ISP normal.",
+          "Langkah 2: Uji penerjemahan nama domain menggunakan perintah nslookup google.com.",
+          "Langkah 3: Jika nslookup gagal, cek alamat DNS lewat ipconfig /all dan bersihkan cache DNS dengan ipconfig /flushdns."
+        ],
+        "answer_summary": "Masalah hampir pasti berada pada konfigurasi DNS (bukan kabel atau router). Perbaiki alamat DNS server atau jalankan ipconfig /flushdns."
+      },
+      "pdf_summary_path": "./assets/pdf/ringkasan-jaringan.pdf",
+      "pdf_size_label": "~13 KB (Luring)",
+      "is_published": true,
+      "thumbnail": "./assets/img/security-troubleshooting.svg",
+      "video": {
+        "title": "4 Perintah Diagnostik Wajib & Keamanan Jaringan Pemula",
+        "duration_label": "02:30",
+        "duration_seconds": 150,
+        "transcript_vtt": "./assets/vtt/dasar-jaringan.vtt",
+        "resolutions": [
+          { "id": "360p", "label": "360p Hemat Kuota", "estimate": "~3,1 MB", "bitrate": "170 kbps" },
+          { "id": "720p", "label": "720p Jernih (Wi-Fi)", "estimate": "~11,0 MB", "bitrate": "600 kbps" }
+        ],
+        "external_urls": { "360p": "", "720p": "" },
+        "scenes": [
+          { "start": 0, "end": 50, "title": "1. ipconfig /all & ping", "caption": "Pastikan PC mendapat IP, Subnet Mask, Default Gateway, dan DNS valid, lalu uji ping bertahap.", "highlight": ["pc", "utp", "switch"] },
+          { "start": 50, "end": 100, "title": "2. nslookup & tracert", "caption": "Gunakan nslookup untuk memeriksa DNS dan tracert untuk melihat di router hop mana paket melambat atau berhenti.", "highlight": ["switch", "router", "internet"] },
+          { "start": 100, "end": 150, "title": "3. Keamanan Jaringan Dasar", "caption": "Aktifkan Firewall, gunakan Wi-Fi WPA3/WPA2-AES, selalu cek HTTPS, dan jangan asal klik tautan phishing.", "highlight": ["pc", "router", "internet"] }
+        ]
+      },
+      "materials": [
+        {
+          "id": 601,
+          "topic_id": 6,
+          "format_type": "text",
+          "tier_level": "dasar",
+          "title": "4 Perintah Troubleshooting Jaringan (Windows CLI)",
+          "content_html": "<p>Menurut panduan diagnostik resmi Microsoft Learn, ikuti urutan 4 perintah bawaan ini saat koneksi bermasalah:</p><ol><li><code>ipconfig /all</code> — Menampilkan alamat IP, Subnet Mask, Default Gateway, MAC address, dan DNS. Tambahan praktis: <code>ipconfig /renew</code> (minta ulang IP DHCP) &amp; <code>ipconfig /flushdns</code> (bersihkan cache DNS).</li><li><code>ping &lt;tujuan&gt;</code> — Mengirim ICMP Echo Request untuk menguji koneksi ke Gateway, DNS, lalu IP eksternal (mis. <code>ping 8.8.8.8</code>).</li><li><code>nslookup &lt;domain&gt;</code> — Mengecek apakah server DNS berhasil menerjemahkan nama domain ke IP (mis. <code>nslookup kemdikbud.go.id 8.8.8.8</code>).</li><li><code>tracert &lt;tujuan&gt;</code> — Melacak setiap lompatan (<em>hop</em>) router menuju tujuan memakai kenaikan TTL agar titik macet/lambat mudah terlihat. (Tambahkan <code>-d</code> agar lebih cepat.)</li></ol>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Microsoft Learn — Windows Commands (ipconfig, ping, nslookup, tracert).",
+          "is_required": true,
+          "order_index": 1,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 602,
+          "topic_id": 6,
+          "format_type": "text",
+          "tier_level": "menengah",
+          "title": "Ancaman Umum & Kebiasaan Keamanan Jaringan Dasar",
+          "content_html": "<p>Koneksi cepat saja tidak cukup jika tidak aman. Kenali perlindungan dasar berikut:</p><ul><li><strong>Wi-Fi WPA3 (SAE):</strong> Menggantikan PSK pada WPA2 dengan protokol <em>Dragonfly</em> agar lebih kebal terhadap tebakan kata sandi luring (<em>offline dictionary attack</em>). Pada Wi-Fi publik terbuka, <em>Enhanced Open (OWE)</em> membantu mengenkripsi lalu lintas.</li><li><strong>Firewall:</strong> Menyaring lalu lintas masuk/keluar berdasarkan alamat IP, port, dan aturan keamanan sehingga akses mencurigakan dapat diblokir.</li><li><strong>HTTPS (TLS) &amp; Anti-Phishing:</strong> Selalu periksa gembok/HTTPS saat login, dan verifikasi keaslian alamat domain untuk menghindari situs tiruan (<em>phishing</em>) serta penyadapan (<em>man-in-the-middle</em>).</li><li><strong>Prinsip kata sandi &amp; pembaruan:</strong> Pakai kata sandi panjang &amp; unik, aktifkan 2FA pada akun sekolah, dan perbarui sistem operasi/perangkat secara rutin.</li></ul>",
+          "media_url": null,
+          "transcript_text": null,
+          "source_reference": "Cisco Wireless Security (WPA3) & Panduan Praktik Aman Jaringan.",
+          "is_required": true,
+          "order_index": 2,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 603,
+          "topic_id": 6,
+          "format_type": "illustration",
+          "tier_level": "dasar",
+          "title": "Visual Alur Diagnostik 4 Langkah & Pilar Keamanan",
+          "content_html": "<p>Simpan alur ini di ingatan saat melakukan praktik troubleshooting komputer laboratorium maupun jaringan rumah.</p>",
+          "media_url": "./assets/img/security-troubleshooting.svg",
+          "image_alt": "Diagram 4 langkah diagnostik ipconfig, ping, nslookup, tracert serta 4 kebiasaan keamanan dasar WPA3, Firewall, HTTPS, dan anti-phishing.",
+          "transcript_text": null,
+          "source_reference": "Adaptasi Visual Microsoft Learn & Cisco — Smart Learning SMK.",
+          "is_required": true,
+          "order_index": 3,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        },
+        {
+          "id": 604,
+          "topic_id": 6,
+          "format_type": "video",
+          "tier_level": "dasar",
+          "title": "Video Ringkas: Alur Troubleshooting & Keamanan Wi-Fi",
+          "content_html": "<p>Panduan singkat memakai perintah CLI bawaan dan menjaga keamanan perangkat saat terhubung ke Wi-Fi publik atau lab.</p>",
+          "media_url": "./assets/vtt/dasar-jaringan.vtt",
+          "transcript_text": "[00:00] Mulai diagnostik dari ipconfig /all untuk memastikan PC punya IP, Gateway, dan DNS.\n[00:50] Lanjutkan dengan ping ke Gateway dan 8.8.8.8, lalu nslookup bila masalah hanya pada nama domain, dan tracert untuk melacak hop router.\n[01:40] Lindungi jaringan dengan WPA3, Firewall aktif, selalu HTTPS, serta waspada tautan phishing.",
+          "source_reference": "Smart Learning SMK (2026).",
+          "is_required": true,
+          "order_index": 4,
+          "curated_by": "Bapak Hendra Wijaya, S.Kom."
+        }
+      ],
+      "references": [
+        { "title": "Microsoft Learn — Windows Command Reference: ping", "publisher": "Microsoft Learn", "note": "Dokumentasi resmi perintah diagnostik ping", "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping" },
+        { "title": "Microsoft Learn — Windows Command Reference: ipconfig", "publisher": "Microsoft Learn", "note": "Panduan opsi /all, /renew, dan /flushdns", "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig" },
+        { "title": "Microsoft Learn — Windows Command Reference: tracert & nslookup", "publisher": "Microsoft Learn", "note": "Pelacakan rute router dan kueri DNS", "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert" }
+      ]
+    }
+  ]
+}

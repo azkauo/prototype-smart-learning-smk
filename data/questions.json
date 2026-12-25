@@ -1,0 +1,518 @@
+{
+  "diagnostic": [
+    {
+      "id": 1,
+      "topic_id": 1,
+      "category": "diagnostic",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Perangkat jaringan yang bertugas menghubungkan banyak komputer di dalam satu ruang laboratorium lokal (LAN) adalah…",
+      "options": [
+        { "id": "a", "text": "Switch" },
+        { "id": "b", "text": "Printer" },
+        { "id": "c", "text": "Monitor" },
+        { "id": "d", "text": "Flashdisk" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Pilih perangkat aktif tempat banyak kabel UTP komputer dicolokkan.",
+      "hint_2_text": "Perangkat ini meneruskan data di jaringan lokal memakai alamat MAC.",
+      "explanation_text": "Switch menghubungkan perangkat akhir (PC) dalam satu jaringan lokal (LAN) menggunakan alamat MAC."
+    },
+    {
+      "id": 2,
+      "topic_id": 1,
+      "category": "diagnostic",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Perangkat mana yang berfungsi sebagai gerbang (Default Gateway) untuk menghubungkan jaringan LAN sekolah ke jaringan Internet (WAN)?",
+      "options": [
+        { "id": "a", "text": "Kabel UTP" },
+        { "id": "b", "text": "Router" },
+        { "id": "c", "text": "Keyboard" },
+        { "id": "d", "text": "Konektor RJ-45" }
+      ],
+      "correct_answer": "b",
+      "hint_1_text": "Perangkat ini menghubungkan dua jaringan yang berbeda.",
+      "hint_2_text": "Biasanya diberi alamat .1 di jaringan LAN (contoh: 192.168.10.1).",
+      "explanation_text": "Router mengarahkan paket antarjaringan berbeda (LAN ke WAN/Internet) dan bertindak sebagai Default Gateway."
+    },
+    {
+      "id": 3,
+      "topic_id": 1,
+      "category": "diagnostic",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Gaya belajar mana yang paling nyaman kamu gunakan saat pertama kali mengenal topik jaringan baru?",
+      "is_preference_question": true,
+      "options": [
+        { "id": "text", "text": "Membaca penjelasan teks ringkas dan langkah terstruktur", "format": "text" },
+        { "id": "illustration", "text": "Melihat diagram, gambar skema, dan infografis visual", "format": "illustration" },
+        { "id": "video", "text": "Menonton video animasi singkat disertai transkrip", "format": "video" }
+      ],
+      "correct_answer": null,
+      "hint_1_text": "Pilih cara belajar yang paling mudah kamu ikuti saat ini.",
+      "hint_2_text": "Kamu selalu bisa berpindah format kapan saja di halaman Materi.",
+      "explanation_text": "Preferensi ini membantu membuka tab materi utama yang paling sesuai untukmu lebih dahulu."
+    }
+  ],
+  "practice": [
+    {
+      "id": 10,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Apa yang dimaksud dengan jaringan komputer?",
+      "options": [
+        { "id": "a", "text": "Kumpulan perangkat yang saling terhubung untuk berbagi informasi dan sumber daya" },
+        { "id": "b", "text": "Perangkat yang hanya digunakan untuk mengetik dokumen" },
+        { "id": "c", "text": "Aplikasi untuk membuat desain grafis" },
+        { "id": "d", "text": "Alat untuk mencetak dokumen di atas kertas" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Fokus pada kata kunci: saling terhubung dan berbagi.",
+      "hint_2_text": "Jaringan memungkinkan banyak komputer bertukar data, file, printer, atau koneksi Internet bersama.",
+      "explanation_text": "Jaringan komputer adalah kumpulan perangkat yang saling terhubung melalui media transmisi untuk berbagi informasi dan sumber daya."
+    },
+    {
+      "id": 15,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Jaringan komputer yang menghubungkan beberapa gedung dalam satu wilayah kota/kabupaten disebut…",
+      "options": [
+        { "id": "a", "text": "MAN (Metropolitan Area Network)" },
+        { "id": "b", "text": "LAN (Local Area Network)" },
+        { "id": "c", "text": "PAN (Personal Area Network)" },
+        { "id": "d", "text": "NIC (Network Interface Card)" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Ingat urutan luas wilayah: PAN (pribadi) → LAN (ruangan/gedung) → ? (kota) → WAN (global).",
+      "hint_2_text": "Huruf 'M' berasal dari kata Metropolitan (perkotaan).",
+      "explanation_text": "MAN menghubungkan beberapa jaringan lokal (LAN) di dalam satu cakupan wilayah kota/metropolitan."
+    },
+    {
+      "id": 11,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "topology_dnd",
+      "prompt_text": "Rakit koneksi jaringan dasar di laboratorium agar PC Client dapat terhubung ke Internet secara benar melalui jalur LAN ke WAN.",
+      "topology_spec": {
+        "nodes": [
+          { "id": "pc", "label": "PC Client", "sublabel": "End Device", "role": "Perangkat akhir pengguna" },
+          { "id": "utp", "label": "Kabel UTP", "sublabel": "Cat6 / RJ-45", "role": "Media transmisi kabel LAN" },
+          { "id": "switch", "label": "Switch", "sublabel": "LAN (Layer 2)", "role": "Penghubung perangkat lokal" },
+          { "id": "router", "label": "Router", "sublabel": "Gateway (Layer 3)", "role": "Penghubung LAN ke WAN" },
+          { "id": "internet", "label": "Internet", "sublabel": "WAN / ISP", "role": "Jaringan global eksternal" }
+        ],
+        "valid_edges_undirected": [
+          ["pc", "utp"], ["utp", "switch"], ["switch", "router"], ["router", "internet"]
+        ],
+        "step_labels": [
+          { "edge": ["pc", "utp"], "label": "PC Client terhubung ke Kabel UTP" },
+          { "edge": ["utp", "switch"], "label": "Kabel UTP terhubung ke Switch (LAN)" },
+          { "edge": ["switch", "router"], "label": "Switch terhubung ke Router (Gateway)" },
+          { "edge": ["router", "internet"], "label": "Router terhubung ke Internet (WAN)" }
+        ],
+        "feedback_rules": {
+          "missing_switch": "PC belum bisa berbagi jaringan lokal tanpa perantara Switch.",
+          "pc_to_internet": "Perangkat akhir perlu melewati Switch dan Router sebelum menuju Internet.",
+          "skip_utp": "Hubungkan PC Client ke Kabel UTP terlebih dahulu sebelum ke Switch.",
+          "skip_router": "Switch hanya bekerja di dalam LAN. Hubungkan Switch ke Router (Gateway) agar bisa menuju Internet.",
+          "wrong_order": "Periksa kembali urutan jalur dari sisi kiri (PC Client) ke sisi kanan (Internet)."
+        }
+      },
+      "hint_1_text": "Mulailah dari PC Client (Slot 1), sambungkan melalui Kabel UTP menuju pusat LAN (Switch).",
+      "hint_2_text": "Urutan lengkapnya: PC Client ↔ Kabel UTP ↔ Switch ↔ Router ↔ Internet.",
+      "hint_2_image_url": "./assets/img/hint-topology-guide.svg",
+      "explanation_text": "PC Client mengirim data lewat Kabel UTP menuju Switch, lalu diteruskan ke Router sebagai Default Gateway untuk keluar ke Internet."
+    },
+    {
+      "id": 12,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Apa keunggulan utama Switch dibanding Hub di laboratorium berisi 24 komputer?",
+      "options": [
+        { "id": "a", "text": "Switch mengirim frame tepat ke port tujuan memakai alamat MAC, sehingga lebih efisien" },
+        { "id": "b", "text": "Switch memperbesar ukuran layar monitor komputer" },
+        { "id": "c", "text": "Switch menggantikan peran penyedia listrik sekolah" },
+        { "id": "d", "text": "Switch menghapus seluruh berkas otomatis setiap hari" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Ingat cara kerja Hub yang menyiarkan sinyal ke semua port sekaligus.",
+      "hint_2_text": "Switch mempelajari alamat MAC tiap port di Layer 2.",
+      "explanation_text": "Switch mencegah tabrakan data tidak perlu dengan meneruskan frame hanya ke port pemilik alamat MAC tujuan."
+    },
+    {
+      "id": 13,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "menengah",
+      "question_type": "mcq",
+      "prompt_text": "Sebuah PC dapat ping komputer sebelah di LAN namun gagal membuka Internet. Pemeriksaan awal yang paling masuk akal adalah…",
+      "options": [
+        { "id": "a", "text": "Mengecek Default Gateway, koneksi Switch ke Router, dan jalur WAN ISP" },
+        { "id": "b", "text": "Mengganti mouse dan keyboard komputer sebelah" },
+        { "id": "c", "text": "Mematikan semua lampu ruangan lab" },
+        { "id": "d", "text": "Mengubah tema warna komputer menjadi gelap" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Ping lokal berhasil artinya LAN (PC–Switch) sehat.",
+      "hint_2_text": "Periksa titik keluar LAN yaitu Router Gateway dan ISP.",
+      "explanation_text": "Titik keluar LAN berada pada Default Gateway (Router) dan jalur WAN ISP."
+    },
+    {
+      "id": 14,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Pada topologi Star (20 PC ke 1 Switch), bila kabel UTP PC-07 putus, dampak yang terjadi adalah…",
+      "options": [
+        { "id": "a", "text": "Hanya PC-07 terputus; 19 PC lainnya tetap normal" },
+        { "id": "b", "text": "Seluruh 20 PC langsung mati total" },
+        { "id": "c", "text": "Router otomatis menghapus seluruh IP lokal" },
+        { "id": "d", "text": "Kabel Fiber Optik ISP ikut terputus" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Setiap PC pada topologi Star punya jalur kabel khusus menuju Switch.",
+      "hint_2_text": "Keunggulan Star adalah isolasi gangguan satu node.",
+      "explanation_text": "Karena terhubung independen ke port Switch, gangguan satu kabel hanya memengaruhi PC tersebut."
+    },
+    {
+      "id": 16,
+      "topic_id": 1,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Lab-1 (192.168.10.0/24) dan Lab-2 (192.168.20.0/24) adalah dua subnet berbeda. Perangkat utama agar keduanya bisa berkomunikasi adalah…",
+      "options": [
+        { "id": "a", "text": "Router untuk meneruskan paket antar-subnet (routing)" },
+        { "id": "b", "text": "Kabel USB antar monitor" },
+        { "id": "c", "text": "Printer tanpa alamat IP" },
+        { "id": "d", "text": "Mengganti wallpaper desktop" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Switch bekerja dalam satu LAN; komunikasi lintas subnet butuh Layer 3.",
+      "hint_2_text": "Perangkat Layer 3 memakai tabel routing untuk memindahkan paket antar-network.",
+      "explanation_text": "Router membaca IP tujuan dan meneruskan paket antar-subnet berbeda."
+    },
+    {
+      "id": 201,
+      "topic_id": 2,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Berapa jumlah lapisan pada Model OSI dan Model TCP/IP secara berturut-turut?",
+      "options": [
+        { "id": "a", "text": "7 lapisan (OSI) dan 4 lapisan (TCP/IP)" },
+        { "id": "b", "text": "4 lapisan (OSI) dan 7 lapisan (TCP/IP)" },
+        { "id": "c", "text": "5 lapisan (OSI) dan 5 lapisan (TCP/IP)" },
+        { "id": "d", "text": "3 lapisan (OSI) dan 6 lapisan (TCP/IP)" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "TCP/IP lebih ringkas karena menggabungkan beberapa lapisan atas dan bawah.",
+      "hint_2_text": "OSI memiliki lapisan Application, Presentation, Session, Transport, Network, Data Link, dan Physical.",
+      "explanation_text": "Model OSI memiliki 7 lapisan konseptual, sedangkan Model TCP/IP merangkumnya menjadi 4 lapisan praktis."
+    },
+    {
+      "id": 202,
+      "topic_id": 2,
+      "category": "practice",
+      "difficulty": "menengah",
+      "question_type": "mcq",
+      "prompt_text": "Pada Model OSI, Router bekerja terutama pada lapisan… dengan nama PDU…",
+      "options": [
+        { "id": "a", "text": "Layer 3 (Network) — Packet" },
+        { "id": "b", "text": "Layer 2 (Data Link) — Frame" },
+        { "id": "c", "text": "Layer 1 (Physical) — Bit" },
+        { "id": "d", "text": "Layer 4 (Transport) — Segment" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Alamat IP dan routing berada di lapisan ketiga.",
+      "hint_2_text": "Bit (L1), Frame (L2), Packet (L3), Segment (L4).",
+      "explanation_text": "Router melakukan routing berdasarkan alamat IP pada Layer 3 (Network) dengan PDU bernama Packet."
+    },
+    {
+      "id": 203,
+      "topic_id": 2,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Dalam pemetaan Model TCP/IP ke Model OSI, lapisan 'Network Access (Link)' pada TCP/IP menggabungkan lapisan OSI mana saja?",
+      "options": [
+        { "id": "a", "text": "Layer 1 (Physical) dan Layer 2 (Data Link)" },
+        { "id": "b", "text": "Layer 5 (Session) dan Layer 6 (Presentation)" },
+        { "id": "c", "text": "Layer 3 (Network) dan Layer 4 (Transport)" },
+        { "id": "d", "text": "Layer 6 (Presentation) dan Layer 7 (Application)" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "TCP/IP menggabungkan dua lapisan terbawah menjadi satu.",
+      "hint_2_text": "Layer terbawah OSI menangani kabel/bit (L1) dan frame/MAC (L2).",
+      "explanation_text": "Lapisan Network Access pada TCP/IP mencakup fungsi fisik (L1) dan tautan data lokal (L2) dari Model OSI."
+    },
+    {
+      "id": 301,
+      "topic_id": 3,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Manakah alamat IPv4 Privat yang sesuai standar IETF RFC 1918?",
+      "options": [
+        { "id": "a", "text": "192.168.10.25" },
+        { "id": "b", "text": "8.8.8.8" },
+        { "id": "c", "text": "1.1.1.1" },
+        { "id": "d", "text": "142.250.4.100" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Tiga blok RFC 1918: 10.x.x.x, 172.16–31.x.x, dan 192.168.x.x.",
+      "hint_2_text": "8.8.8.8 dan 1.1.1.1 adalah DNS publik di Internet.",
+      "explanation_text": "192.168.10.25 termasuk blok privat 192.168.0.0/16."
+    },
+    {
+      "id": 302,
+      "topic_id": 3,
+      "category": "practice",
+      "difficulty": "menengah",
+      "question_type": "mcq",
+      "prompt_text": "Berapa maksimum alamat host aktif pada subnet mask /25 (255.255.255.128)?",
+      "options": [
+        { "id": "a", "text": "126 host" },
+        { "id": "b", "text": "254 host" },
+        { "id": "c", "text": "62 host" },
+        { "id": "d", "text": "128 host" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Prefiks /25 menyisakan 7 bit host (2^7 = 128 total alamat).",
+      "hint_2_text": "Jangan lupa kurangi 2 alamat khusus (Network ID & Broadcast).",
+      "explanation_text": "2^7 - 2 = 126 host aktif pada subnet /25."
+    },
+    {
+      "id": 303,
+      "topic_id": 3,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Berapa panjang bit alamat IPv6 dan prefiks standar untuk Unique Local Address (ULA) menurut RFC 4193?",
+      "options": [
+        { "id": "a", "text": "128 bit dengan prefiks fc00::/7" },
+        { "id": "b", "text": "32 bit dengan prefiks 192.168.0.0/16" },
+        { "id": "c", "text": "64 bit dengan prefiks 10.0.0.0/8" },
+        { "id": "d", "text": "48 bit dengan prefiks ff00::/8" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "IPv6 4 kali lebih panjang dari IPv4 (32 × 4).",
+      "hint_2_text": "ULA merupakan padanan lokal privat IPv6 yang memakai blok fc00::/7.",
+      "explanation_text": "IPv6 menggunakan alamat 128-bit dan RFC 4193 menetapkan fc00::/7 sebagai Unique Local Address."
+    },
+    {
+      "id": 401,
+      "topic_id": 4,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Media transmisi paling tepat untuk menghubungkan dua gedung sekolah berjarak 600 meter dan kebal gangguan elektromagnetik adalah…",
+      "options": [
+        { "id": "a", "text": "Fiber Optik" },
+        { "id": "b", "text": "Kabel UTP Cat5e tunggal" },
+        { "id": "c", "text": "Kabel USB printer" },
+        { "id": "d", "text": "Bluetooth jarak dekat" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Kabel UTP dibatasi sekitar 100 meter per segmen.",
+      "hint_2_text": "Pulsa cahaya tahan terhadap interferensi listrik dan petir.",
+      "explanation_text": "Fiber Optik mendukung jarak jauh dan kebal EMI."
+    },
+    {
+      "id": 402,
+      "topic_id": 4,
+      "category": "practice",
+      "difficulty": "menengah",
+      "question_type": "mcq",
+      "prompt_text": "Urutan dua warna pertama (pin 1 dan pin 2) pada standar T568B adalah…",
+      "options": [
+        { "id": "a", "text": "Putih Oranye, Oranye" },
+        { "id": "b", "text": "Putih Hijau, Hijau" },
+        { "id": "c", "text": "Putih Biru, Biru" },
+        { "id": "d", "text": "Putih Cokelat, Cokelat" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "T568A dimulai Putih Hijau–Hijau; T568B menukarnya dengan pasangan oranye.",
+      "hint_2_text": "Ingat: Putih Oranye, Oranye, Putih Hijau, Biru, ...",
+      "explanation_text": "Pin 1–2 pada standar T568B adalah Putih Oranye dan Oranye."
+    },
+    {
+      "id": 403,
+      "topic_id": 4,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Perbedaan utama Fiber Optik Single-Mode (SMF) dibanding Multimode (MMF) adalah…",
+      "options": [
+        { "id": "a", "text": "SMF berinti lebih tipis (~8–10 µm), memakai laser, dan menjangkau jarak jauh (kilometer)" },
+        { "id": "b", "text": "SMF hanya mendukung jarak maksimal 50 meter di dalam ruangan" },
+        { "id": "c", "text": "SMF menghantarkan arus listrik DC melalui tembaga" },
+        { "id": "d", "text": "MMF tidak bisa digunakan di dalam gedung sekolah" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "SMF digunakan oleh ISP dan backbone antarkota.",
+      "hint_2_text": "Inti sangat tipis memungkinkan satu mode cahaya laser melaju jauh tanpa banyak pantulan.",
+      "explanation_text": "SMF memakai inti ~8–10 µm dengan sumber laser untuk jarak jauh hingga puluhan km."
+    },
+    {
+      "id": 501,
+      "topic_id": 5,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Pasangan protokol dan nomor port bawaan (default) yang BENAR adalah…",
+      "options": [
+        { "id": "a", "text": "HTTPS — Port 443" },
+        { "id": "b", "text": "DNS — Port 80" },
+        { "id": "c", "text": "HTTP — Port 22" },
+        { "id": "d", "text": "SSH — Port 53" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "HTTP tidak terenkripsi berada di port 80; versi amannya (TLS) punya nomor berbeda.",
+      "hint_2_text": "Ingat: SSH=22, DNS=53, HTTP=80, HTTPS=443.",
+      "explanation_text": "HTTPS berjalan secara default di port 443 dengan enkripsi TLS."
+    },
+    {
+      "id": 502,
+      "topic_id": 5,
+      "category": "practice",
+      "difficulty": "menengah",
+      "question_type": "mcq",
+      "prompt_text": "Urutan yang tepat pada proses pembukaan koneksi TCP (3-way handshake) adalah…",
+      "options": [
+        { "id": "a", "text": "SYN → SYN-ACK → ACK" },
+        { "id": "b", "text": "ACK → SYN → FIN" },
+        { "id": "c", "text": "GET → POST → OK" },
+        { "id": "d", "text": "PING → PONG → ACK" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Client memulai dengan sinyal sinkronisasi (SYN).",
+      "hint_2_text": "Server membalas dengan gabungan sinkronisasi & konfirmasi, lalu Client menutup dengan ACK.",
+      "explanation_text": "TCP 3-way handshake dimulai dari SYN (client), dibalas SYN-ACK (server), lalu dikonfirmasi ACK (client)."
+    },
+    {
+      "id": 503,
+      "topic_id": 5,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Mengapa UDP lebih dipilih dibanding TCP untuk DNS kueri ringan, siaran langsung video, dan HTTP/3 (QUIC)?",
+      "options": [
+        { "id": "a", "text": "Karena UDP tidak memerlukan handshake dan overhead konfirmasi sehingga latensi sangat rendah" },
+        { "id": "b", "text": "Karena UDP otomatis mengenkripsi kata sandi bank tanpa TLS" },
+        { "id": "c", "text": "Karena UDP selalu mengirim ulang seluruh paket yang hilang 10 kali" },
+        { "id": "d", "text": "Karena UDP hanya bisa berjalan pada kabel Fiber Optik" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Pada komunikasi real-time, kecepatan respons lebih diutamakan daripada retransmission panjang.",
+      "hint_2_text": "UDP bersifat connectionless sehingga paket langsung dikirim.",
+      "explanation_text": "UDP meminimalkan latensi karena tidak melakukan 3-way handshake seperti TCP."
+    },
+    {
+      "id": 601,
+      "topic_id": 6,
+      "category": "practice",
+      "difficulty": "dasar",
+      "question_type": "mcq",
+      "prompt_text": "Perintah Windows CLI yang dipakai untuk melihat alamat IP, Subnet Mask, Default Gateway, dan server DNS secara lengkap adalah…",
+      "options": [
+        { "id": "a", "text": "ipconfig /all" },
+        { "id": "b", "text": "ping -t" },
+        { "id": "c", "text": "mkdir net" },
+        { "id": "d", "text": "dir /s" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Awali dengan singkatan dari IP Configuration.",
+      "hint_2_text": "Tambahkan opsi /all untuk melihat MAC address dan DNS lengkap.",
+      "explanation_text": "ipconfig /all menampilkan konfigurasi jaringan lengkap termasuk IP, Subnet Mask, Gateway, MAC, dan DNS."
+    },
+    {
+      "id": 602,
+      "topic_id": 6,
+      "category": "practice",
+      "difficulty": "menengah",
+      "question_type": "mcq",
+      "prompt_text": "Sebuah PC sukses melakukan 'ping 8.8.8.8', namun gagal membuka situs web memakai nama domain. Perintah berikutnya yang paling tepat untuk memeriksa akar masalah adalah…",
+      "options": [
+        { "id": "a", "text": "nslookup kemdikbud.go.id" },
+        { "id": "b", "text": "Format ulang hard disk" },
+        { "id": "c", "text": "Ganti konektor listrik monitor" },
+        { "id": "d", "text": "Cabut semua kabel di Switch lab" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "Koneksi IP sudah sehat; masalah kemungkinan berada di penerjemahan nama domain.",
+      "hint_2_text": "Gunakan alat kueri DNS bawaan Windows.",
+      "explanation_text": "nslookup memeriksa apakah server DNS dapat menerjemahkan nama domain ke alamat IP."
+    },
+    {
+      "id": 603,
+      "topic_id": 6,
+      "category": "practice",
+      "difficulty": "lanjutan",
+      "question_type": "mcq",
+      "prompt_text": "Apa keunggulan keamanan utama WPA3-Personal dibanding WPA2-Personal pada jaringan Wi-Fi?",
+      "options": [
+        { "id": "a", "text": "Menggunakan SAE (Dragonfly) untuk mencegah serangan tebakan kata sandi luring (offline dictionary attack)" },
+        { "id": "b", "text": "Menghapus kebutuhan password sama sekali di seluruh router kantor" },
+        { "id": "c", "text": "Membuat jangkauan sinyal Wi-Fi menembus jarak 50 km" },
+        { "id": "d", "text": "Mengubah semua port Switch menjadi port HDMI" }
+      ],
+      "correct_answer": "a",
+      "hint_1_text": "WPA2 PSK rentan terhadap perekaman handshake lalu ditebak kata sandinya secara luring.",
+      "hint_2_text": "WPA3 mengganti PSK dengan metode autentikasi SAE.",
+      "explanation_text": "WPA3 menggantikan PSK dengan SAE (Simultaneous Authentication of Equals / Dragonfly) yang jauh lebih tahan terhadap serangan kamus luring."
+    }
+  ],
+  "evaluation": [
+    {
+      "id": 1001,
+      "topic_id": 1,
+      "category": "evaluation",
+      "difficulty": "menengah",
+      "question_type": "hybrid",
+      "title": "Studi Kasus Evaluasi Hibrida: Koneksi Lab TJKT ke Internet",
+      "prompt_text": "Sekolah baru saja membuka Ruang Lab TJKT-2. Susunlah topologi jaringan dasar yang benar pada minigame drag & drop, lalu jelaskan dengan bahasamu sendiri alasan setiap perangkat dibutuhkan agar PC Client bisa mengakses Internet dengan aman dan rapi.",
+      "topology_spec": {
+        "nodes": [
+          { "id": "pc", "label": "PC Client", "sublabel": "Lab TJKT-2", "role": "Perangkat siswa" },
+          { "id": "utp", "label": "Kabel UTP", "sublabel": "Cat6 / RJ-45", "role": "Media transmisi" },
+          { "id": "switch", "label": "Switch", "sublabel": "LAN (Layer 2)", "role": "Pusat jaringan lokal" },
+          { "id": "router", "label": "Router", "sublabel": "Gateway", "role": "Gerbang keluar LAN" },
+          { "id": "internet", "label": "Internet", "sublabel": "WAN / ISP", "role": "Jaringan global" }
+        ],
+        "valid_edges_undirected": [
+          ["pc", "utp"], ["utp", "switch"], ["switch", "router"], ["router", "internet"]
+        ],
+        "step_labels": [
+          { "edge": ["pc", "utp"], "label": "PC Client terhubung ke Kabel UTP" },
+          { "edge": ["utp", "switch"], "label": "Kabel UTP terhubung ke Switch (LAN)" },
+          { "edge": ["switch", "router"], "label": "Switch terhubung ke Router (Gateway)" },
+          { "edge": ["router", "internet"], "label": "Router terhubung ke Internet (WAN)" }
+        ],
+        "feedback_rules": {
+          "missing_switch": "PC belum bisa berbagi jaringan lokal tanpa perantara Switch.",
+          "pc_to_internet": "Perangkat akhir perlu melewati Switch dan Router sebelum menuju Internet.",
+          "skip_utp": "Tambahkan Kabel UTP sebagai jalur fisik antara PC Client dan Switch.",
+          "skip_router": "Hubungkan Switch ke Router (Gateway) agar paket bisa keluar ke Internet."
+        }
+      },
+      "keyword_checklist_json": {
+        "keywords": ["switch", "router", "kabel", "lan", "gateway", "internet"],
+        "min_match_for_green": 4,
+        "require_source_box": true
+      },
+      "hint_1_text": "Pastikan uraianmu menyebut peran kabel UTP, fungsi Switch di LAN, dan fungsi Router sebagai Gateway menuju Internet.",
+      "hint_2_text": "Gunakan struktur paragraf sederhana: (1) Jalur lokal dari PC ke Switch, (2) Peran Router Gateway, (3) Alasan memilih rujukan yang terpercaya.",
+      "explanation_text": "Evaluasi hibrida dinilai dari validitas graf topologi, checklist kata kunci awal, dan verifikasi akhir oleh guru beserta pemeriksaan kejujuran sumber."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="tpro dpro">
+  <title id="tpro">Protokol Jaringan: TCP 3-Way Handshake, UDP, dan Port Umum</title>
+  <desc id="dpro">Ilustrasi perbandingan koneksi TCP (SYN, SYN-ACK, ACK) dengan UDP yang ringan serta daftar port umum 22, 53, 67/68, 80, dan 443.</desc>
+  <rect width="880" height="330" rx="18" fill="#F8FAFC"/>
+  <text x="440" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Protokol Transpor (TCP vs UDP) &amp; Port Layanan Populer</text>
+
+  <!-- TCP Handshake -->
+  <rect x="34" y="54" width="402" height="162" rx="14" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
+  <text x="54" y="80" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">TCP — Andal &amp; Terurut (3-Way Handshake)</text>
+  <text x="108" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Client</text>
+  <text x="360" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Server</text>
+  <line x1="108" y1="114" x2="108" y2="196" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="360" y1="114" x2="360" y2="196" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="112" y1="126" x2="352" y2="142" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="234" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#1D4ED8">1. SYN →</text>
+  <line x1="354" y1="152" x2="114" y2="168" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="234" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#0F766E">← 2. SYN-ACK</text>
+  <line x1="112" y1="178" x2="352" y2="192" stroke="#059669" stroke-width="2.5"/>
+  <text x="234" y="182" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#059669">3. ACK → (Siap Kirim)</text>
+
+  <!-- UDP -->
+  <rect x="454" y="54" width="392" height="162" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="474" y="80" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#B45309">UDP — Cepat &amp; Ringan (Tanpa Handshake)</text>
+  <text x="530" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Pengirim</text>
+  <text x="772" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Penerima</text>
+  <line x1="530" y1="114" x2="530" y2="196" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="772" y1="114" x2="772" y2="196" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="534" y1="132" x2="766" y2="140" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <line x1="534" y1="154" x2="766" y2="162" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <line x1="534" y1="176" x2="766" y2="184" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="650" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#92400E">Paket langsung dikirim</text>
+  <text x="650" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Cocok: DNS, Live Streaming, Game Online, HTTP/3</text>
+
+  <!-- Port Umum -->
+  <rect x="34" y="232" width="812" height="76" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="54" y="254" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Nomor Port Populer (Well-Known Ports 0–1023):</text>
+  <g transform="translate(54, 266)" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="0" y="0" width="120" height="28" rx="7" fill="#EFF6FF" stroke="#3B82F6"/><text x="60" y="18" fill="#1D4ED8">22 · SSH</text>
+    <rect x="132" y="0" width="120" height="28" rx="7" fill="#F0FDFA" stroke="#14B8A6"/><text x="192" y="18" fill="#0F766E">53 · DNS</text>
+    <rect x="264" y="0" width="126" height="28" rx="7" fill="#FEF3C7" stroke="#F59E0B"/><text x="327" y="18" fill="#92400E">67/68 · DHCP</text>
+    <rect x="402" y="0" width="116" height="28" rx="7" fill="#F1F5F9" stroke="#64748B"/><text x="460" y="18" fill="#334155">80 · HTTP</text>
+    <rect x="530" y="0" width="124" height="28" rx="7" fill="#ECFDF5" stroke="#059669"/><text x="592" y="18" fill="#047857">443 · HTTPS</text>
+    <rect x="666" y="0" width="106" height="28" rx="7" fill="#E0E7FF" stroke="#6366F1"/><text x="719" y="18" fill="#3730A3">21 · FTP</text>
+  </g>
+</svg>
